@@ -14,8 +14,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        display: ['Orbitron', 'sans-serif'],
-        body: ['Space Grotesk', 'sans-serif'],
+        display: ['ui-sans-serif', 'system-ui', 'sans-serif'],
+        body: ['ui-sans-serif', 'system-ui', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",
@@ -52,9 +52,9 @@ export default {
           foreground: "hsl(var(--card-foreground))",
         },
         cyber: {
-          cyan: "hsl(175, 100%, 50%)",
-          purple: "hsl(260, 100%, 65%)",
-          pink: "hsl(320, 100%, 60%)",
+          cyan: "hsl(190, 68%, 32%)",
+          purple: "hsl(215, 52%, 43%)",
+          pink: "hsl(34, 72%, 48%)",
           dark: "hsl(0, 0%, 4%)",
         },
       },
@@ -89,7 +89,7 @@ export default {
       },
       backgroundImage: {
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
-        "cyber-grid": "linear-gradient(hsl(175 100% 50% / 0.03) 1px, transparent 1px), linear-gradient(90deg, hsl(175 100% 50% / 0.03) 1px, transparent 1px)",
+        "cyber-grid": "linear-gradient(hsl(190 68% 32% / 0.035) 1px, transparent 1px), linear-gradient(90deg, hsl(190 68% 32% / 0.035) 1px, transparent 1px)",
       },
       backgroundSize: {
         "grid": "50px 50px",

@@ -25,15 +25,6 @@ const Hero = () => {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.2 }}
-              className="inline-block glass px-4 py-2 rounded-full mb-6"
-            >
-              
-            </motion.div>
-
             <motion.h1
               className="text-4xl md:text-6xl lg:text-7xl font-display font-bold mb-6 leading-tight"
               initial={{ opacity: 0, y: 20 }}
@@ -63,7 +54,10 @@ const Hero = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.5 }}
             >
-              1+ Year Experience • Route Academy Graduate • Information Systems Student at Assiut University
+              Frontend Developer with 1+ year of experience, building responsive and user-friendly web applications.
+              <span className="mt-2 block">
+                Accounting &amp; Information Systems graduate <span aria-hidden="true">·</span> Route Academy graduate <span aria-hidden="true">·</span> Assiut University
+              </span>
             </motion.p>
 
             <motion.div
@@ -100,6 +94,7 @@ const Hero = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-muted-foreground hover:text-primary transition-colors hover:scale-110 transform"
+                aria-label="GitHub profile"
               >
                 <Github size={28} />
               </a>
@@ -108,12 +103,14 @@ const Hero = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-muted-foreground hover:text-primary transition-colors hover:scale-110 transform"
+                aria-label="LinkedIn profile"
               >
                 <Linkedin size={28} />
               </a>
               <a
                 href="mailto:youseffebraheem351@gmail.com"
                 className="text-muted-foreground hover:text-primary transition-colors hover:scale-110 transform"
+                aria-label="Send an email"
               >
                 <Mail size={28} />
               </a>
@@ -141,6 +138,7 @@ const Hero = () => {
                   src={profileImage}
                   alt="Yousef Ebraheem"
                   className="w-full h-full object-cover"
+                  decoding="async"
                 />
               </motion.div>
 
