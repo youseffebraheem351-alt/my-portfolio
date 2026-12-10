@@ -45,18 +45,21 @@ const Hero = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.4 }}
             >
-              Frontend Developer | Angular Specialist
+              Front-end developer, Angular and TypeScript
             </motion.p>
 
             <motion.p
-              className="text-muted-foreground mb-8 max-w-lg mx-auto lg:mx-0"
+              className="text-muted-foreground mb-8 max-w-xl mx-auto lg:mx-0"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.5 }}
             >
-              Frontend Developer with 1+ year of experience, building responsive and user-friendly web applications.
-              <span className="mt-2 block">
-                Accounting &amp; Information Systems graduate <span aria-hidden="true">·</span> Route Academy graduate <span aria-hidden="true">·</span> Assiut University
+              I'm a front-end developer from Damietta, Egypt. I studied Information Systems at Assiut University and graduated in 2026, then spent eight months at Route Academy building interfaces instead of reading about them.
+              <span className="mt-4 block">
+                Most of what I know came from shipping something and then fixing what broke: an e-commerce app with login, a cart and an admin page; a movies app pulling from a public API; a games portal. I also built and delivered a gym's website for a paying client, which taught me more about requirements than any course did.
+              </span>
+              <span className="mt-4 block">
+                I work in Angular and TypeScript, I'm comfortable in plain HTML and CSS, and I'm learning React.
               </span>
             </motion.p>
 
