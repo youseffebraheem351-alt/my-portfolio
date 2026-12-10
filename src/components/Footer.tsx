@@ -20,7 +20,7 @@ const Footer = () => {
             <div className="flex items-center gap-3">
               <a
                 className="glass hover-glow rounded-full p-3 text-muted-foreground hover:text-primary transition-colors"
-                href="mailto:youssefebraheem351@gmail.com"
+                href="mailto:youseffebraheem351@gmail.com"
                 aria-label="Email"
               >
                 <Mail size={20} />
@@ -36,7 +36,7 @@ const Footer = () => {
               </a>
               <a
                 className="glass hover-glow rounded-full p-3 text-muted-foreground hover:text-primary transition-colors"
-                href="https://www.linkedin.com/"
+                href="https://www.linkedin.com/in/youssef-ebraheem-4bb30038b"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn"
@@ -48,7 +48,7 @@ const Footer = () => {
 
           <div className="mt-8 pt-6 border-t border-border flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
             <div className="text-sm text-muted-foreground">
-              © {year} Youssef Ebraheem. All rights reserved.
+              © {year} Youssef Ebraheem Ahmed. All rights reserved.
             </div>
             <div className="text-sm text-muted-foreground">
               Dark mode ready • Tailwind • Vite
@@ -61,4 +61,3 @@ const Footer = () => {
 };
 
 export default Footer;
-
