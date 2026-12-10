@@ -38,7 +38,7 @@ const projects = [
     image:
       "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1600&q=80",
     liveUrl: "https://freshcart-rouge-chi.vercel.app/login",
-    githubUrl: "https://github.com/youseffebraheem351-alt/ecommerce-app-phi-green",
+    githubUrl: "https://github.com/youseffebraheem351-alt/fresh_cart",
     tags: ["Angular", "TypeScript", "Bootstrap", "REST API"],
   },
   {
