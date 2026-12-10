@@ -33,10 +33,10 @@ const Hero = () => {
             >
               Hi, I'm{" "}
               <span className="text-gradient">
-                Yousef
+                Youssef
               </span>
               <br />
-              <span className="text-gradient">Ebraheem</span>
+              <span className="text-gradient">Ebraheem Ahmed</span>
             </motion.h1>
 
             <motion.p
@@ -61,7 +61,7 @@ const Hero = () => {
             </motion.p>
 
             <motion.div
-              className="flex items-center justify-center lg:justify-start gap-4"
+              className="flex flex-wrap items-center justify-center lg:justify-start gap-4"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.6 }}
@@ -136,7 +136,7 @@ const Hero = () => {
               >
                 <img
                   src={profileImage}
-                  alt="Yousef Ebraheem"
+                  alt="Youssef Ebraheem Ahmed"
                   className="w-full h-full object-cover"
                   decoding="async"
                 />
