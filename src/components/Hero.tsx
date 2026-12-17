@@ -7,9 +7,9 @@ const socials = [
 
 export default function Hero() {
   return (
-    <section id="top" className="relative border-b border-line">
+    <section id="top" className="relative border-b border-line pt-16">
       <div className="grid grid-cols-1 lg:grid-cols-12">
-        <div className="relative order-1 h-[46vh] min-h-[300px] w-full overflow-hidden lg:order-2 lg:col-span-5 lg:h-[calc(100vh-4rem)]">
+        <div className="relative order-1 h-[46vh] min-h-[300px] w-full overflow-hidden lg:order-2 lg:col-span-5 lg:h-[calc(100vh-8rem)]">
           <img
             src={portrait}
             alt="Youssef Ebraheem Ahmed"
