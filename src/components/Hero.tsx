@@ -162,7 +162,7 @@ export default function Hero() {
                 Angular
               </span>
               <span className="glass mono absolute -left-2 bottom-6 rounded-full px-3.5 py-2 text-[10px] uppercase tracking-[0.18em] text-[var(--text)] sm:bottom-10">
-                React
+                TypeScript
               </span>
             </div>
           </div>
