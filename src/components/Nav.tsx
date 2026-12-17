@@ -23,7 +23,7 @@ export default function Nav() {
         <div
           className={`flex items-center justify-between gap-3 rounded-full border px-2.5 py-2 transition-all duration-500 sm:px-3 ${
             lifted
-              ? "border-[var(--border)] bg-[var(--surface-strong)] shadow-[0_24px_60px_-40px_rgba(0,0,0,0.95)] backdrop-blur-xl"
+              ? "border-[var(--border)] bg-[var(--glass-nav)] shadow-[0_24px_60px_-40px_rgba(0,0,0,0.95)] backdrop-blur-xl"
               : "border-transparent bg-transparent"
           }`}
         >

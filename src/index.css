@@ -50,6 +50,7 @@
     --muted: #a9b0c4;
     --surface: rgba(255, 255, 255, 0.04);
     --surface-strong: rgba(255, 255, 255, 0.07);
+    --glass-nav: rgba(10, 11, 17, 0.72);
     --border: rgba(255, 255, 255, 0.085);
     --border-strong: rgba(255, 255, 255, 0.2);
     --violet: #7c5cff;
@@ -91,6 +92,7 @@
     --muted: #4d4840;
     --surface: rgba(255, 255, 255, 0.66);
     --surface-strong: rgba(255, 255, 255, 0.9);
+    --glass-nav: rgba(250, 248, 243, 0.8);
     --border: rgba(28, 22, 14, 0.1);
     --border-strong: rgba(28, 22, 14, 0.22);
     --grad: linear-gradient(100deg, #6a44f2 0%, #5b34e6 46%, #0b8ba1 100%);
