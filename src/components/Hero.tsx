@@ -33,11 +33,11 @@ export default function Hero() {
   }, []);
 
   return (
-    <section ref={ref} id="top" className="relative overflow-hidden pb-8 pt-32 sm:pt-40">
+    <section ref={ref} id="top" className="relative overflow-hidden pb-16 pt-32 sm:pb-24 sm:pt-40">
       <div className="aurora" aria-hidden="true" />
 
       <div className="shell relative">
-        <div className="grid grid-cols-12 gap-3 sm:gap-4">
+        <div className="grid grid-cols-12 gap-5 sm:gap-6 lg:gap-12">
           <div
             className="card grad-ring rise col-span-12 flex flex-col justify-between p-7 sm:p-10 lg:col-span-7 lg:p-12"
             style={{ ["--d" as string]: "0ms" }}
@@ -134,7 +134,7 @@ export default function Hero() {
           </div>
 
           <div
-            className="card rise relative col-span-12 min-h-[420px] overflow-hidden p-0 lg:col-span-5 lg:min-h-0"
+            className="rise relative col-span-12 min-h-[420px] overflow-hidden rounded-[24px] p-0 shadow-[0_50px_140px_-50px_rgba(124,92,255,0.65)] lg:col-span-5 lg:mt-8 lg:min-h-0"
             style={{ ["--d" as string]: "120ms" }}
           >
             <img
