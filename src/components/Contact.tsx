@@ -1,8 +1,10 @@
+import { useCallback, useEffect, useRef, useState } from "react";
 import Reveal from "./Reveal";
-import Magnetic from "./Magnetic";
+import SectionRail from "./SectionRail";
+
+const EMAIL = "youseffebraheem351@gmail.com";
 
 const details = [
-  { label: "Email", value: "youseffebraheem351@gmail.com", href: "mailto:youseffebraheem351@gmail.com" },
   { label: "Phone", value: "010 2936 3208", href: "tel:+201029363208" },
   { label: "GitHub", value: "youseffebraheem351-alt", href: "https://github.com/youseffebraheem351-alt" },
   {
@@ -13,55 +15,100 @@ const details = [
 ];
 
 export default function Contact() {
+  const [copied, setCopied] = useState(false);
+  const timer = useRef<number | undefined>(undefined);
+
+  useEffect(() => () => window.clearTimeout(timer.current), []);
+
+  const copy = useCallback(async () => {
+    try {
+      await navigator.clipboard.writeText(EMAIL);
+      setCopied(true);
+      window.clearTimeout(timer.current);
+      timer.current = window.setTimeout(() => setCopied(false), 2200);
+    } catch {
+      window.location.href = `mailto:${EMAIL}`;
+    }
+  }, []);
+
   return (
-    <section id="contact" className="py-10 sm:py-14">
-      <div className="shell">
-        <Reveal>
-          <div className="card grad-ring relative overflow-hidden p-6 sm:p-10">
-            <div className="blob drift-a -right-24 -top-24 h-72 w-72 bg-[var(--violet)] opacity-40" aria-hidden="true" />
-            <div className="blob drift-b -bottom-28 left-1/3 h-64 w-64 bg-[var(--cyan)] opacity-25" aria-hidden="true" />
+    <SectionRail id="contact" index="03" label="Contact">
+      <Reveal>
+        <div className="card grad-ring relative overflow-hidden p-7 sm:p-10 lg:p-12">
+          <div className="blob -right-28 -top-28 h-80 w-80 bg-[var(--violet)] opacity-40" aria-hidden="true" />
+          <div className="blob -bottom-32 left-1/3 h-72 w-72 bg-[var(--cyan)] opacity-25" aria-hidden="true" />
 
-            <div className="relative">
-              <p className="mono text-[10px] uppercase tracking-[0.22em] text-[var(--muted)]">03 — Contact</p>
-              <h2 className="mt-3 max-w-[24ch] text-[clamp(1.9rem,4.4vw,3.2rem)] font-bold leading-[1.02]">
-                Let&apos;s build something <span className="grad-text">worth keeping</span>.
-              </h2>
-              <p className="mt-5 max-w-[34rem] text-[15px] leading-relaxed text-[var(--muted)] sm:text-base">
-                Open to remote front-end roles and freelance work. Email is the fastest way to reach me;
-                the links below all work.
-              </p>
+          <div className="relative">
+            <h2 className="max-w-[20ch] text-[clamp(2rem,4.6vw,3.6rem)] leading-[1.0]">
+              Let&apos;s build something <span className="grad-text">worth keeping</span>.
+            </h2>
+            <p className="mt-6 max-w-[42ch] text-[14.5px] leading-[1.7] text-[var(--muted)]">
+              Open to remote front-end roles and freelance work. Email is the fastest way to reach me;
+              the links below all work.
+            </p>
 
-              <Magnetic
-                href="mailto:youseffebraheem351@gmail.com"
-                className="mt-8 inline-flex items-center gap-3 rounded-full grad-bg px-6 py-3.5 text-sm font-semibold text-[#07080b] shadow-[0_18px_45px_-18px_rgba(124,92,255,0.9)]"
+            <button
+              type="button"
+              onClick={copy}
+              className="group mt-9 flex w-full flex-col items-start gap-5 rounded-[20px] border border-[var(--border)] bg-[var(--surface)] p-6 text-left transition-colors duration-300 hover:border-[var(--border-strong)] hover:bg-[var(--surface-strong)] sm:flex-row sm:items-center sm:justify-between sm:p-7"
+            >
+              <span className="min-w-0">
+                <span className="label block">Email</span>
+                <span className="mt-2.5 block break-all text-[clamp(1.1rem,3.2vw,1.9rem)] font-medium tracking-[-0.025em]">
+                  {EMAIL}
+                </span>
+              </span>
+              <span
+                aria-live="polite"
+                className="glass mono flex shrink-0 items-center gap-2 rounded-full px-4 py-2.5 text-[10px] uppercase tracking-[0.18em] text-[var(--text)]"
               >
-                youseffebraheem351@gmail.com
-              </Magnetic>
+                {copied ? (
+                  <>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                      <path d="m4 12.5 5 5L20 6.5" />
+                    </svg>
+                    Copied
+                  </>
+                ) : (
+                  <>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                      <rect x="9" y="9" width="11" height="11" rx="2.5" />
+                      <path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H6a2.5 2.5 0 0 0-2.5 2.5V13" />
+                    </svg>
+                    Copy
+                  </>
+                )}
+              </span>
+            </button>
 
-              <dl className="mt-10 grid gap-6 border-t border-[var(--border)] pt-7 sm:grid-cols-2 lg:grid-cols-4">
-                {details.map((item) => (
-                  <div key={item.label}>
-                    <dt className="mono text-[10px] uppercase tracking-[0.2em] text-[var(--muted)]">
-                      {item.label}
-                    </dt>
-                    <dd className="mt-2 text-sm">
-                      <a
-                        href={item.href}
-                        {...(item.href.startsWith("http")
-                          ? { target: "_blank", rel: "noopener noreferrer" }
-                          : {})}
-                        className="link-underline text-[var(--text)]"
-                      >
-                        {item.value}
-                      </a>
-                    </dd>
-                  </div>
-                ))}
-              </dl>
-            </div>
+            <a
+              href={`mailto:${EMAIL}`}
+              className="link-underline mt-5 inline-flex items-center gap-2 text-[13px] text-[var(--muted)] transition-colors hover:text-[var(--text)]"
+            >
+              Or open it in your mail app
+            </a>
+
+            <dl className="mt-10 grid gap-7 border-t border-[var(--border)] pt-8 sm:grid-cols-3">
+              {details.map((item) => (
+                <div key={item.label}>
+                  <dt className="label">{item.label}</dt>
+                  <dd className="mt-3 text-[13.5px]">
+                    <a
+                      href={item.href}
+                      {...(item.href.startsWith("http")
+                        ? { target: "_blank", rel: "noopener noreferrer" }
+                        : {})}
+                      className="link-underline text-[var(--text)]"
+                    >
+                      {item.value}
+                    </a>
+                  </dd>
+                </div>
+              ))}
+            </dl>
           </div>
-        </Reveal>
-      </div>
-    </section>
+        </div>
+      </Reveal>
+    </SectionRail>
   );
 }

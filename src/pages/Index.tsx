@@ -5,14 +5,22 @@ import Work from "@/components/Work";
 import About from "@/components/About";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import Cursor from "@/components/Cursor";
+import ScrollProgress from "@/components/ScrollProgress";
+import { useSmoothScroll } from "@/lib/useSmoothScroll";
 
 const Index = () => {
+  useSmoothScroll();
+
   return (
     <div className="grain relative min-h-screen overflow-x-hidden bg-[var(--bg)] text-[var(--text)]">
+      <Cursor />
+      <ScrollProgress />
+
       <div className="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
-        <div className="blob drift-a left-[-10%] top-[-12%] h-[520px] w-[520px] bg-[var(--violet)] opacity-30" />
-        <div className="blob drift-b right-[-8%] top-[18%] h-[420px] w-[420px] bg-[var(--cyan)] opacity-15" />
-        <div className="blob drift-a bottom-[-10%] left-[25%] h-[460px] w-[460px] bg-[var(--violet)] opacity-15" />
+        <div className="blob left-[-12%] top-[-14%] h-[520px] w-[520px] bg-[var(--violet)] opacity-25" />
+        <div className="blob right-[-10%] top-[26%] h-[440px] w-[440px] bg-[var(--cyan)] opacity-10" />
+        <div className="blob bottom-[-12%] left-[22%] h-[480px] w-[480px] bg-[var(--violet)] opacity-12" />
       </div>
 
       <a
@@ -22,7 +30,10 @@ const Index = () => {
         Skip to content
       </a>
 
-      <div className="pointer-events-none fixed inset-x-0 top-0 z-40 h-24 bg-gradient-to-b from-[var(--bg)] via-[var(--bg)]/75 to-transparent" aria-hidden="true" />
+      <div
+        className="pointer-events-none fixed inset-x-0 top-0 z-40 h-24 bg-gradient-to-b from-[var(--bg)] via-[var(--bg)]/75 to-transparent"
+        aria-hidden="true"
+      />
 
       <div className="relative z-10">
         <Nav />
