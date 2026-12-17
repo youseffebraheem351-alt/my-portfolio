@@ -45,7 +45,7 @@ const Hero = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.4 }}
             >
-              Junior front-end developer, Angular and TypeScript.
+              Computers and Information graduate, Information Systems department, and a Route Academy graduate.
             </motion.p>
 
             <motion.p
@@ -54,7 +54,7 @@ const Hero = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.5 }}
             >
-              I've built a gym site, an online shop and a movies app.
+              One year of hands-on Angular and TypeScript.
             </motion.p>
 
             <motion.div
