@@ -18,9 +18,9 @@ const Index = () => {
       <ScrollProgress />
 
       <div className="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
-        <div className="blob left-[-12%] top-[-14%] h-[520px] w-[520px] bg-[var(--violet)] opacity-25" />
-        <div className="blob right-[-10%] top-[26%] h-[440px] w-[440px] bg-[var(--cyan)] opacity-10" />
-        <div className="blob bottom-[-12%] left-[22%] h-[480px] w-[480px] bg-[var(--violet)] opacity-12" />
+        <div className="blob left-[-12%] top-[-14%] h-[560px] w-[560px] bg-[var(--violet)] opacity-[0.13]" />
+        <div className="blob right-[-10%] top-[26%] h-[460px] w-[460px] bg-[var(--cyan)] opacity-[0.06]" />
+        <div className="blob bottom-[-12%] left-[22%] h-[520px] w-[520px] bg-[var(--violet)] opacity-[0.07]" />
       </div>
 
       <a

@@ -248,7 +248,9 @@
     position: absolute;
     inset: -20% -10%;
     pointer-events: none;
-    opacity: 0.75;
+    opacity: 0.5;
+    -webkit-mask-image: linear-gradient(to bottom, #000 34%, transparent 94%);
+    mask-image: linear-gradient(to bottom, #000 34%, transparent 94%);
     background:
       radial-gradient(38% 44% at 22% 24%, rgba(124, 92, 255, 0.42), transparent 70%),
       radial-gradient(34% 40% at 78% 18%, rgba(34, 211, 238, 0.22), transparent 72%),

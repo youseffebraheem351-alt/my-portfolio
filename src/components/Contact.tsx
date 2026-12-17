@@ -35,8 +35,8 @@ export default function Contact() {
     <SectionRail id="contact" index="03" label="Contact">
       <Reveal>
         <div className="card grad-ring relative overflow-hidden p-7 sm:p-10 lg:p-12">
-          <div className="blob -right-28 -top-28 h-80 w-80 bg-[var(--violet)] opacity-40" aria-hidden="true" />
-          <div className="blob -bottom-32 left-1/3 h-72 w-72 bg-[var(--cyan)] opacity-25" aria-hidden="true" />
+          <div className="blob -right-28 -top-28 h-80 w-80 bg-[var(--violet)] opacity-25" aria-hidden="true" />
+          <div className="blob -bottom-32 left-1/3 h-72 w-72 bg-[var(--cyan)] opacity-[0.15]" aria-hidden="true" />
 
           <div className="relative">
             <h2 className="max-w-[20ch] text-[clamp(2rem,4.6vw,3.6rem)] leading-[1.0]">

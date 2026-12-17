@@ -50,7 +50,7 @@ export default function Hero() {
               <p className="label">Front-end developer · Angular &amp; TypeScript</p>
             </div>
 
-            <h1 className="display mt-10 text-[clamp(3rem,7.4vw,6rem)]">
+            <h1 className="display mt-10 text-[clamp(2.7rem,6.6vw,5.6rem)]">
               <span className="grad-text">Youssef</span>
               <br />
               Ebraheem Ahmed
@@ -111,7 +111,7 @@ export default function Hero() {
               }}
             />
             <div
-              className="pointer-events-none absolute inset-0 bg-[radial-gradient(120%_80%_at_15%_0%,rgba(124,92,255,0.34),transparent_58%)] mix-blend-screen"
+              className="pointer-events-none absolute inset-0 bg-[radial-gradient(120%_80%_at_15%_0%,rgba(124,92,255,0.22),transparent_58%)] mix-blend-screen"
               aria-hidden="true"
             />
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#06070a] via-[#06070a]/25 to-transparent" />

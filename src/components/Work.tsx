@@ -172,7 +172,7 @@ export default function Work() {
                 <p className="mt-2.5 max-w-[46ch] text-[13.5px] leading-[1.65] text-[var(--muted)]">
                   {project.blurb}
                 </p>
-                <ul className="mt-5 flex flex-wrap gap-1.5">
+                <ul className="mt-auto flex flex-wrap gap-1.5 pt-5">
                   {project.tags.map((tag) => (
                     <li
                       key={tag}
@@ -209,7 +209,7 @@ export default function Work() {
 
         <Reveal delay={300} className="col-span-12 lg:col-span-5">
           <div className="card grad-ring relative h-full overflow-hidden p-7 sm:p-9">
-            <div className="blob -right-16 -top-20 h-44 w-44 bg-[var(--violet)] opacity-40" aria-hidden="true" />
+            <div className="blob -right-16 -top-20 h-44 w-44 bg-[var(--violet)] opacity-25" aria-hidden="true" />
             <p className="label">Currently</p>
             <p className="mt-3 max-w-[24ch] text-[17px] font-medium leading-snug">
               Looking for a remote front-end team to build with.

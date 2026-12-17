@@ -20,7 +20,7 @@ export default function About() {
       <div className="grid grid-cols-12 gap-3 sm:gap-4">
         <Reveal className="col-span-12 lg:col-span-7">
           <div className="card grad-ring relative h-full overflow-hidden p-7 sm:p-10">
-            <div className="blob -left-24 bottom-0 h-60 w-60 bg-[var(--violet)] opacity-30" aria-hidden="true" />
+            <div className="blob -left-24 bottom-0 h-60 w-60 bg-[var(--violet)] opacity-[0.18]" aria-hidden="true" />
             <h2 className="relative text-[clamp(1.9rem,3.4vw,2.7rem)] leading-[1.02]">
               Interfaces that feel <span className="grad-text">finished</span>.
             </h2>
