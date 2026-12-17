@@ -12,8 +12,8 @@ export default function Hero() {
   return (
     <section id="top" className="relative overflow-hidden pt-28 md:pt-36">
       <div className="shell">
-        <div className="grid items-start gap-14 md:grid-cols-12 md:gap-10">
-          <div className="md:col-span-7">
+        <div className="grid gap-y-12 md:grid-cols-12 md:gap-x-10">
+          <div className="md:col-span-12">
             <div className="animate-rise flex items-center gap-3" style={{ animationDelay: "60ms" }}>
               <img
                 src={avatar}
@@ -32,8 +32,10 @@ export default function Hero() {
               <br />
               <em className="text-accent">Ahmed</em>
             </h1>
+          </div>
 
-            <div className="animate-rise mt-8 max-w-measure space-y-1.5" style={{ animationDelay: "240ms" }}>
+          <div className="md:col-span-6 md:pt-2">
+            <div className="animate-rise max-w-measure space-y-1.5" style={{ animationDelay: "240ms" }}>
               <p className="text-[15px] leading-relaxed text-ink-soft sm:text-base">
                 Computers and Information graduate, Information Systems department, and a Route Academy
                 graduate.
@@ -77,7 +79,7 @@ export default function Hero() {
             </p>
           </div>
 
-          <div className="md:col-span-4 md:col-start-9 md:pt-1">
+          <div className="md:col-span-4 md:col-start-9 md:self-end">
             <Reveal delay={260}>
               <div className="border border-line bg-surface/70 p-5">
                 <div className="flex items-center justify-between border-b border-line pb-3">
