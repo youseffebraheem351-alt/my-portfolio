@@ -17,14 +17,14 @@ export default function Footer() {
   }, []);
 
   return (
-    <footer className="border-t border-line py-7">
-      <div className="shell flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-        <p className="font-mono text-[10.5px] uppercase tracking-[0.16em] text-ink-soft">
+    <footer className="pb-8 pt-2">
+      <div className="shell flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+        <p className="mono text-[10px] uppercase tracking-[0.18em] text-[var(--muted)]">
           © {new Date().getFullYear()} Youssef Ebraheem Ahmed
         </p>
-        <div className="flex items-center gap-5 font-mono text-[10.5px] uppercase tracking-[0.16em] text-ink-soft">
+        <div className="mono flex items-center gap-4 text-[10px] uppercase tracking-[0.18em] text-[var(--muted)]">
           <span>Damietta, EG · {time}</span>
-          <a href="#top" className="link-underline text-ink">
+          <a href="#top" className="link-underline text-[var(--text)]">
             Top ↑
           </a>
         </div>

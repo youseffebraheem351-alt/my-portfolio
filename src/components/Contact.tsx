@@ -1,4 +1,5 @@
 import Reveal from "./Reveal";
+import Magnetic from "./Magnetic";
 
 const details = [
   { label: "Email", value: "youseffebraheem351@gmail.com", href: "mailto:youseffebraheem351@gmail.com" },
@@ -13,47 +14,52 @@ const details = [
 
 export default function Contact() {
   return (
-    <section id="contact" className="py-20 md:py-28">
+    <section id="contact" className="py-10 sm:py-14">
       <div className="shell">
         <Reveal>
-          <p className="eyebrow">03 — Contact</p>
-          <h2 className="display mt-4 text-[clamp(2.2rem,5vw,3.9rem)] font-medium leading-[0.98]">
-            Let&apos;s work together<span className="text-accent">.</span>
-          </h2>
-          <p className="mt-6 max-w-[34rem] text-[15px] leading-relaxed text-ink-soft sm:text-base">
-            Open to remote front-end roles and freelance work. Email is the fastest way to reach me; the
-            links below all work.
-          </p>
-        </Reveal>
+          <div className="card grad-ring relative overflow-hidden p-6 sm:p-10">
+            <div className="blob drift-a -right-24 -top-24 h-72 w-72 bg-[var(--violet)] opacity-40" aria-hidden="true" />
+            <div className="blob drift-b -bottom-28 left-1/3 h-64 w-64 bg-[var(--cyan)] opacity-25" aria-hidden="true" />
 
-        <Reveal delay={80}>
-          <a
-            href="mailto:youseffebraheem351@gmail.com"
-            className="link-underline display mt-9 inline-block text-[1.35rem] font-medium tracking-[-0.02em] sm:text-[2rem]"
-          >
-            youseffebraheem351@gmail.com
-          </a>
-        </Reveal>
+            <div className="relative">
+              <p className="mono text-[10px] uppercase tracking-[0.22em] text-[var(--muted)]">03 — Contact</p>
+              <h2 className="mt-3 max-w-[24ch] text-[clamp(1.9rem,4.4vw,3.2rem)] font-bold leading-[1.02]">
+                Let&apos;s build something <span className="grad-text">worth keeping</span>.
+              </h2>
+              <p className="mt-5 max-w-[34rem] text-[15px] leading-relaxed text-[var(--muted)] sm:text-base">
+                Open to remote front-end roles and freelance work. Email is the fastest way to reach me;
+                the links below all work.
+              </p>
 
-        <Reveal delay={140}>
-          <dl className="mt-14 grid gap-8 border-t border-line pt-8 sm:grid-cols-2 lg:grid-cols-4">
-            {details.map((item) => (
-              <div key={item.label}>
-                <dt className="eyebrow">{item.label}</dt>
-                <dd className="mt-2 text-sm">
-                  <a
-                    href={item.href}
-                    {...(item.href.startsWith("http")
-                      ? { target: "_blank", rel: "noopener noreferrer" }
-                      : {})}
-                    className="link-underline text-ink"
-                  >
-                    {item.value}
-                  </a>
-                </dd>
-              </div>
-            ))}
-          </dl>
+              <Magnetic
+                href="mailto:youseffebraheem351@gmail.com"
+                className="mt-8 inline-flex items-center gap-3 rounded-full grad-bg px-6 py-3.5 text-sm font-semibold text-[#07080b] shadow-[0_18px_45px_-18px_rgba(124,92,255,0.9)]"
+              >
+                youseffebraheem351@gmail.com
+              </Magnetic>
+
+              <dl className="mt-10 grid gap-6 border-t border-[var(--border)] pt-7 sm:grid-cols-2 lg:grid-cols-4">
+                {details.map((item) => (
+                  <div key={item.label}>
+                    <dt className="mono text-[10px] uppercase tracking-[0.2em] text-[var(--muted)]">
+                      {item.label}
+                    </dt>
+                    <dd className="mt-2 text-sm">
+                      <a
+                        href={item.href}
+                        {...(item.href.startsWith("http")
+                          ? { target: "_blank", rel: "noopener noreferrer" }
+                          : {})}
+                        className="link-underline text-[var(--text)]"
+                      >
+                        {item.value}
+                      </a>
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          </div>
         </Reveal>
       </div>
     </section>

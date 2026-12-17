@@ -8,22 +8,31 @@ import Footer from "@/components/Footer";
 
 const Index = () => {
   return (
-    <div className="grain min-h-screen bg-paper text-ink">
+    <div className="grain relative min-h-screen overflow-x-hidden bg-[var(--bg)] text-[var(--text)]">
+      <div className="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
+        <div className="blob drift-a left-[-10%] top-[-12%] h-[520px] w-[520px] bg-[var(--violet)] opacity-40" />
+        <div className="blob drift-b right-[-8%] top-[18%] h-[420px] w-[420px] bg-[var(--cyan)] opacity-20" />
+        <div className="blob drift-a bottom-[-10%] left-[25%] h-[460px] w-[460px] bg-[var(--violet)] opacity-20" />
+      </div>
+
       <a
         href="#work"
-        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[70] focus:rounded focus:bg-ink focus:px-4 focus:py-2 focus:text-sm focus:text-paper"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[70] focus:rounded-full focus:bg-[var(--violet)] focus:px-4 focus:py-2 focus:text-sm focus:text-white"
       >
         Skip to content
       </a>
-      <Nav />
-      <main>
-        <Hero />
-        <Marquee />
-        <Work />
-        <About />
-        <Contact />
-      </main>
-      <Footer />
+
+      <div className="relative z-10">
+        <Nav />
+        <main>
+          <Hero />
+          <Marquee />
+          <Work />
+          <About />
+          <Contact />
+        </main>
+        <Footer />
+      </div>
     </div>
   );
 };
