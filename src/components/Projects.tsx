@@ -1,5 +1,5 @@
-import ecommerce from "@/assets/project-ecommerce.jpg";
-import shopping from "@/assets/project-shopping.jpg";
+import ecommerce from "@/assets/work-ec-tall.webp";
+import shopping from "@/assets/work-os-tall.webp";
 import playgrid from "@/assets/work-pg-tall.webp";
 import freshcart from "@/assets/work-fc-tall.webp";
 import cinevault from "@/assets/work-cv-tall.webp";
