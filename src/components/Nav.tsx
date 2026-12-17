@@ -2,8 +2,9 @@ import { useEffect, useState } from "react";
 import ThemeToggle from "./ThemeToggle";
 
 const links = [
-  { label: "Work", href: "#work" },
-  { label: "About", href: "#about" },
+  { label: "Home", href: "#top" },
+  { label: "Skills", href: "#skills" },
+  { label: "Projects", href: "#projects" },
   { label: "Contact", href: "#contact" },
 ];
 
