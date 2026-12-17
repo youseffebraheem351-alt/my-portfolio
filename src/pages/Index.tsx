@@ -10,9 +10,9 @@ const Index = () => {
   return (
     <div className="grain relative min-h-screen overflow-x-hidden bg-[var(--bg)] text-[var(--text)]">
       <div className="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
-        <div className="blob drift-a left-[-10%] top-[-12%] h-[520px] w-[520px] bg-[var(--violet)] opacity-40" />
-        <div className="blob drift-b right-[-8%] top-[18%] h-[420px] w-[420px] bg-[var(--cyan)] opacity-20" />
-        <div className="blob drift-a bottom-[-10%] left-[25%] h-[460px] w-[460px] bg-[var(--violet)] opacity-20" />
+        <div className="blob drift-a left-[-10%] top-[-12%] h-[520px] w-[520px] bg-[var(--violet)] opacity-30" />
+        <div className="blob drift-b right-[-8%] top-[18%] h-[420px] w-[420px] bg-[var(--cyan)] opacity-15" />
+        <div className="blob drift-a bottom-[-10%] left-[25%] h-[460px] w-[460px] bg-[var(--violet)] opacity-15" />
       </div>
 
       <a
