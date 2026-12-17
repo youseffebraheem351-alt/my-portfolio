@@ -4,59 +4,58 @@
 
 @layer base {
   :root {
-    --paper: 45 31% 94%;
-    --surface: 42 36% 97%;
-    --ink: 60 6% 7%;
-    --ink-soft: 42 6% 40%;
-    --line: 45 14% 83%;
-    --accent: 13 78% 47%;
+    --paper: 45 20% 96%;
+    --surface: 0 0% 100%;
+    --ink: 60 4% 6%;
+    --ink-soft: 45 5% 40%;
+    --line: 45 8% 86%;
+    --accent: 76 90% 56%;
 
-    /* kept so any remaining shadcn primitives still resolve */
-    --background: 45 31% 94%;
-    --foreground: 60 6% 7%;
-    --card: 42 36% 97%;
-    --card-foreground: 60 6% 7%;
-    --popover: 42 36% 97%;
-    --popover-foreground: 60 6% 7%;
-    --primary: 13 78% 47%;
-    --primary-foreground: 0 0% 100%;
-    --secondary: 42 6% 40%;
+    --background: 45 20% 96%;
+    --foreground: 60 4% 6%;
+    --card: 0 0% 100%;
+    --card-foreground: 60 4% 6%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 60 4% 6%;
+    --primary: 60 4% 6%;
+    --primary-foreground: 45 20% 96%;
+    --secondary: 45 5% 40%;
     --secondary-foreground: 0 0% 100%;
-    --muted: 45 14% 90%;
-    --muted-foreground: 42 6% 40%;
-    --accent-foreground: 0 0% 100%;
+    --muted: 45 10% 92%;
+    --muted-foreground: 45 5% 40%;
+    --accent-foreground: 60 4% 6%;
     --destructive: 0 72% 45%;
     --destructive-foreground: 0 0% 100%;
-    --border: 45 14% 83%;
-    --input: 45 14% 83%;
-    --ring: 13 78% 47%;
-    --radius: 0.75rem;
+    --border: 45 8% 86%;
+    --input: 45 8% 86%;
+    --ring: 76 90% 45%;
+    --radius: 0.5rem;
   }
 
   .dark {
-    --paper: 60 4% 5%;
-    --surface: 60 4% 9%;
-    --ink: 42 29% 91%;
-    --ink-soft: 44 7% 60%;
-    --line: 45 7% 19%;
-    --accent: 15 100% 62%;
+    --paper: 60 3% 4%;
+    --surface: 60 2% 8%;
+    --ink: 45 20% 95%;
+    --ink-soft: 45 5% 60%;
+    --line: 60 3% 18%;
+    --accent: 76 95% 64%;
 
-    --background: 60 4% 5%;
-    --foreground: 42 29% 91%;
-    --card: 60 4% 9%;
-    --card-foreground: 42 29% 91%;
-    --popover: 60 4% 9%;
-    --popover-foreground: 42 29% 91%;
-    --primary: 15 100% 62%;
-    --primary-foreground: 60 4% 5%;
-    --secondary: 44 7% 60%;
-    --secondary-foreground: 60 4% 5%;
-    --muted: 60 4% 14%;
-    --muted-foreground: 44 7% 60%;
-    --accent-foreground: 60 4% 5%;
-    --border: 45 7% 19%;
-    --input: 45 7% 19%;
-    --ring: 15 100% 62%;
+    --background: 60 3% 4%;
+    --foreground: 45 20% 95%;
+    --card: 60 2% 8%;
+    --card-foreground: 45 20% 95%;
+    --popover: 60 2% 8%;
+    --popover-foreground: 45 20% 95%;
+    --primary: 45 20% 95%;
+    --primary-foreground: 60 3% 4%;
+    --secondary: 45 5% 60%;
+    --secondary-foreground: 60 3% 4%;
+    --muted: 60 3% 14%;
+    --muted-foreground: 45 5% 60%;
+    --accent-foreground: 60 3% 4%;
+    --border: 60 3% 18%;
+    --input: 60 3% 18%;
+    --ring: 76 95% 64%;
   }
 
   * {
@@ -65,7 +64,7 @@
 
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 5.5rem;
+    scroll-padding-top: 5rem;
     -webkit-text-size-adjust: 100%;
   }
 
@@ -73,7 +72,6 @@
     background-color: hsl(var(--paper));
     color: hsl(var(--ink));
     font-family: "Inter Tight", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-    font-weight: 400;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
     transition: background-color 0.4s ease, color 0.4s ease;
@@ -81,7 +79,7 @@
 
   ::selection {
     background: hsl(var(--accent));
-    color: #fff;
+    color: hsl(var(--ink));
   }
 
   :focus-visible {
@@ -92,44 +90,35 @@
   h1,
   h2,
   h3 {
-    font-weight: 400;
+    font-weight: 500;
     text-wrap: balance;
   }
 }
 
 @layer components {
   .shell {
-    @apply mx-auto w-full max-w-[1180px] px-5 sm:px-8;
+    @apply mx-auto w-full max-w-[1200px] px-5 sm:px-8;
+  }
+
+  .display {
+    font-family: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+    letter-spacing: -0.035em;
   }
 
   .eyebrow {
     @apply font-mono text-[10.5px] uppercase leading-none tracking-[0.2em] text-ink-soft;
   }
 
-  .hero-name {
-    font-family: "Instrument Serif", Georgia, serif;
-    font-size: clamp(3rem, 8.6vw, 7.6rem);
-    line-height: 0.92;
-    letter-spacing: -0.025em;
-  }
-
-  .display-xl {
-    font-family: "Instrument Serif", Georgia, serif;
-    font-size: clamp(2.3rem, 6vw, 4.6rem);
-    line-height: 0.98;
-    letter-spacing: -0.02em;
-  }
-
-  .serif {
-    font-family: "Instrument Serif", Georgia, serif;
-    letter-spacing: -0.01em;
+  .outline-text {
+    color: transparent;
+    -webkit-text-stroke: 1.3px hsl(var(--ink));
   }
 
   .reveal {
     opacity: 0;
-    transform: translateY(20px);
-    transition: opacity 0.75s cubic-bezier(0.22, 0.7, 0.24, 1),
-      transform 0.75s cubic-bezier(0.22, 0.7, 0.24, 1);
+    transform: translateY(22px);
+    transition: opacity 0.7s cubic-bezier(0.22, 0.7, 0.24, 1),
+      transform 0.7s cubic-bezier(0.22, 0.7, 0.24, 1);
     will-change: opacity, transform;
   }
 
@@ -175,29 +164,17 @@
   }
 
   .group:hover .thumb img {
-    transform: scale(1.035);
-  }
-
-  .tile-lines {
-    background-image: repeating-linear-gradient(
-      -45deg,
-      hsl(var(--ink) / 0.06) 0px,
-      hsl(var(--ink) / 0.06) 1px,
-      transparent 1px,
-      transparent 11px
-    );
+    transform: scale(1.04);
   }
 
   .marquee {
     overflow: hidden;
-    -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
-    mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
   }
 
   .marquee-track {
     display: flex;
     width: max-content;
-    animation: marquee 46s linear infinite;
+    animation: marquee 44s linear infinite;
   }
 
   .marquee:hover .marquee-track {
@@ -210,12 +187,8 @@
     inset: 0;
     z-index: 60;
     pointer-events: none;
-    opacity: 0.028;
+    opacity: 0.03;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
-  }
-
-  .dark .grain::after {
-    opacity: 0.045;
   }
 }
 
@@ -241,7 +214,7 @@
   }
 
   .animate-rise {
-    animation: rise 0.9s cubic-bezier(0.22, 0.7, 0.24, 1) both;
+    animation: rise 0.85s cubic-bezier(0.22, 0.7, 0.24, 1) both;
   }
 }
 
@@ -259,5 +232,11 @@
   .reveal {
     opacity: 1 !important;
     transform: none !important;
+  }
+}
+
+@layer utilities {
+  .on-accent {
+    color: hsl(var(--accent-foreground));
   }
 }

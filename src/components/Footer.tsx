@@ -17,7 +17,7 @@ export default function Footer() {
   }, []);
 
   return (
-    <footer className="border-t border-line py-8">
+    <footer className="border-t border-line py-7">
       <div className="shell flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <p className="font-mono text-[10.5px] uppercase tracking-[0.16em] text-ink-soft">
           © {new Date().getFullYear()} Youssef Ebraheem Ahmed

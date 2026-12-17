@@ -46,7 +46,7 @@ export default {
       },
       fontFamily: {
         sans: ['"Inter Tight"', "ui-sans-serif", "system-ui", "-apple-system", "Segoe UI", "sans-serif"],
-        display: ['"Instrument Serif"', "Georgia", "Cambria", "serif"],
+        display: ['"Space Grotesk"', "ui-sans-serif", "system-ui", "sans-serif"],
         mono: ["ui-monospace", "SFMono-Regular", "Menlo", "Consolas", "monospace"],
       },
       borderRadius: {

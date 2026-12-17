@@ -18,7 +18,7 @@ export default function Nav() {
       frame = requestAnimationFrame(() => {
         const max = document.documentElement.scrollHeight - window.innerHeight;
         setProgress(max > 0 ? Math.min(1, window.scrollY / max) : 0);
-        setLifted(window.scrollY > 20);
+        setLifted(window.scrollY > 16);
       });
     };
     onScroll();
@@ -38,8 +38,10 @@ export default function Nav() {
       }`}
     >
       <div className="shell flex h-16 items-center justify-between gap-4">
-        <a href="#top" className="flex items-baseline gap-2.5" aria-label="Youssef Ebraheem Ahmed, back to top">
-          <span className="font-display text-[1.35rem] leading-none">YE</span>
+        <a href="#top" className="flex items-center gap-2.5" aria-label="Youssef Ebraheem Ahmed, back to top">
+          <span className="grid h-8 w-8 place-items-center bg-accent on-accent display text-[12px] font-semibold leading-none">
+            YE
+          </span>
           <span className="hidden font-mono text-[10px] uppercase tracking-[0.2em] text-ink-soft sm:inline">
             Youssef Ebraheem
           </span>

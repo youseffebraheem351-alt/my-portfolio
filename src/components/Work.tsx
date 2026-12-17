@@ -8,9 +8,8 @@ type Project = {
   title: string;
   blurb: string;
   tags: string[];
-  image?: string;
-  live?: string;
-  note?: string;
+  image: string;
+  live: string;
 };
 
 const projects: Project[] = [
@@ -41,21 +40,13 @@ const projects: Project[] = [
     image: cinevault,
     live: "https://my-stream-list.vercel.app/Home",
   },
-  {
-    index: "04",
-    title: "Gym website",
-    blurb:
-      "A site for a gym client: classes, trainers and a booking enquiry flow. Delivered to the client, so the code and the link stay private.",
-    tags: ["Angular", "TypeScript", "Client work"],
-    note: "Client work · not public",
-  },
 ];
 
 function Arrow() {
   return (
     <svg
-      width="16"
-      height="16"
+      width="18"
+      height="18"
       viewBox="0 0 24 24"
       fill="none"
       stroke="currentColor"
@@ -70,88 +61,69 @@ function Arrow() {
   );
 }
 
-function Card({ project }: { project: Project }) {
-  const body = (
-    <div className="grid gap-5 py-9 md:grid-cols-12 md:items-start md:gap-8 md:py-11">
-      <div className="md:col-span-1 md:pt-2">
-        <span className="font-mono text-[11px] tracking-[0.1em] text-ink-soft">{project.index}</span>
-      </div>
-
-      <div className="md:col-span-5">
-        <h3 className="flex items-baseline gap-2 font-display text-[2rem] leading-none transition-colors duration-300 group-hover:text-accent md:text-[2.9rem]">
-          {project.title}
-          {project.live ? <Arrow /> : null}
-        </h3>
-        <p className="mt-3.5 max-w-sm text-sm leading-relaxed text-ink-soft">{project.blurb}</p>
-        <div className="mt-4 flex flex-wrap gap-x-3 gap-y-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-ink-soft">
-          {project.tags.map((tag) => (
-            <span key={tag} className="border border-line px-2 py-1">
-              {tag}
-            </span>
-          ))}
-        </div>
-      </div>
-
-      <div className="md:col-span-5 md:col-start-8">
-        <div className="thumb aspect-[16/10]">
-          {project.image ? (
-            <img src={project.image} alt={`${project.title} interface`} loading="lazy" decoding="async" />
-          ) : (
-            <div className="tile-lines flex h-full w-full flex-col items-center justify-center gap-2 bg-surface">
-              <span className="font-display text-2xl text-ink">Gym site</span>
-              <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-ink-soft">
-                {project.note}
-              </span>
-            </div>
-          )}
-        </div>
-      </div>
-    </div>
-  );
-
-  if (!project.live) {
-    return <div className="group border-t border-line">{body}</div>;
-  }
-
-  return (
-    <a
-      href={project.live}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="group block border-t border-line"
-      aria-label={`${project.title}, open the live site`}
-    >
-      {body}
-    </a>
-  );
-}
-
 export default function Work() {
   return (
     <section id="work" className="py-20 md:py-28">
       <div className="shell">
         <Reveal>
-          <div className="flex items-end justify-between gap-6 pb-7">
+          <div className="flex items-end justify-between gap-6 border-b border-line pb-6">
             <div>
-              <p className="eyebrow">01 — Selected work</p>
-              <h2 className="display-xl mt-3">Projects</h2>
+              <p className="eyebrow">01 — Work</p>
+              <h2 className="display mt-3 text-[clamp(2rem,4vw,3.1rem)] font-medium leading-none">
+                Selected work
+              </h2>
             </div>
-            <p className="hidden font-mono text-[10px] uppercase tracking-[0.16em] text-ink-soft sm:block">
-              Four builds
-            </p>
+            <p className="font-mono text-[10.5px] uppercase tracking-[0.18em] text-ink-soft">(03)</p>
           </div>
         </Reveal>
 
         <div>
-          {projects.map((project) => (
-            <Card key={project.title} project={project} />
+          {projects.map((project, i) => (
+            <Reveal key={project.title} delay={i * 60}>
+              <a
+                href={project.live}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${project.title}, open the live site`}
+                className="group grid gap-6 border-b border-line py-8 md:grid-cols-12 md:items-center md:gap-8 md:py-10"
+              >
+                <span className="font-mono text-[11px] tracking-[0.1em] text-ink-soft md:col-span-1">
+                  {project.index}
+                </span>
+
+                <div className="md:col-span-5">
+                  <h3 className="display flex items-baseline gap-2 text-2xl font-medium transition-colors duration-300 group-hover:text-accent md:text-[2.1rem]">
+                    {project.title}
+                    <Arrow />
+                  </h3>
+                  <p className="mt-3 max-w-sm text-sm leading-relaxed text-ink-soft">{project.blurb}</p>
+                  <div className="mt-4 flex flex-wrap items-center gap-x-2.5 gap-y-1 font-mono text-[10px] uppercase tracking-[0.14em] text-ink-soft">
+                    {project.tags.map((tag, index) => (
+                      <span key={tag} className="flex items-center gap-2.5">
+                        {tag}
+                        {index < project.tags.length - 1 ? (
+                          <span className="text-accent" aria-hidden="true">
+                            ·
+                          </span>
+                        ) : null}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="md:col-span-6 md:col-start-7">
+                  <div className="thumb aspect-[16/10]">
+                    <img src={project.image} alt={`${project.title} interface`} loading="lazy" decoding="async" />
+                  </div>
+                </div>
+              </a>
+            </Reveal>
           ))}
-          <div className="border-t border-line" />
         </div>
 
         <Reveal>
-          <p className="mt-10 max-w-measure text-sm leading-relaxed text-ink-soft">
-            More of the same on{" "}
+          <p className="mt-10 max-w-[34rem] text-sm leading-relaxed text-ink-soft">
+            More builds, including the smaller practice ones, on{" "}
             <a
               href="https://github.com/youseffebraheem351-alt"
               target="_blank"
@@ -160,7 +132,7 @@ export default function Work() {
             >
               GitHub
             </a>
-            , including the smaller practice builds behind these.
+            .
           </p>
         </Reveal>
       </div>

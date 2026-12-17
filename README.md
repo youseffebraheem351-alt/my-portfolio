@@ -7,15 +7,15 @@ My personal portfolio — a single-page site for the front-end work I do with An
 ## What's in it
 
 - Hero with the short version of who I am and what I work with
-- Selected work: PlayGrid, FreshCart, CineVault and a client gym site
+- Selected work: PlayGrid, FreshCart and CineVault
 - About and toolkit
 - Contact details
 
 ## Stack
 
 - Vite + React + TypeScript
-- Tailwind CSS with a small set of CSS variables for the palette
-- Instrument Serif and Inter Tight, self-described in `index.html`
+- Tailwind CSS with a small set of CSS variables for the palette (paper, ink, one lime accent)
+- Space Grotesk and Inter Tight, loaded in `index.html`
 - Light and dark themes, stored in `localStorage` and applied before first paint
 - No animation library: reveals use `IntersectionObserver` and CSS transitions
 
