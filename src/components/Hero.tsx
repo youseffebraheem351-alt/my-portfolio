@@ -40,27 +40,21 @@ const Hero = () => {
             </motion.h1>
 
             <motion.p
-              className="text-xl md:text-2xl text-muted-foreground mb-4 font-body"
+              className="text-base md:text-lg text-muted-foreground mb-2 font-body"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.4 }}
             >
-              Front-end developer, Angular and TypeScript
+              Junior front-end developer, Angular and TypeScript.
             </motion.p>
 
             <motion.p
-              className="text-muted-foreground mb-8 max-w-xl mx-auto lg:mx-0"
+              className="text-base md:text-lg text-muted-foreground mb-8 max-w-xl mx-auto lg:mx-0 font-body"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.5 }}
             >
-              I'm a front-end developer from Damietta, Egypt. I studied Information Systems at Assiut University and graduated in 2026, then spent eight months at Route Academy building interfaces instead of reading about them.
-              <span className="mt-4 block">
-                Most of what I know came from shipping something and then fixing what broke: an e-commerce app with login, a cart and an admin page; a movies app pulling from a public API; a games portal. I also built and delivered a gym's website for a paying client, which taught me more about requirements than any course did.
-              </span>
-              <span className="mt-4 block">
-                I work in Angular and TypeScript, I'm comfortable in plain HTML and CSS, and I'm learning React.
-              </span>
+              I've built a gym site, an online shop and a movies app.
             </motion.p>
 
             <motion.div
