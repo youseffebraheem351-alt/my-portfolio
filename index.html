@@ -3,18 +3,39 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- TODO: Set the document title to the name of your application -->
-    <title>my Portfolio</title>
-    
-    <!-- TODO: Update og:title to match your application name -->
+    <title>Youssef Ebraheem Ahmed — Front-end Developer</title>
+    <meta
+      name="description"
+      content="Front-end developer in Damietta, Egypt. Angular and TypeScript, one year of hands-on work. Selected projects: PlayGrid, FreshCart, CineVault."
+    />
+    <meta name="author" content="Youssef Ebraheem Ahmed" />
+    <meta name="theme-color" content="#F4F1EA" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0C0C0B" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:type" content="website" />
-    
-
-    <meta name="twitter:card" content="summary_large_image" />
-    
-    
+    <meta property="og:title" content="Youssef Ebraheem Ahmed — Front-end Developer" />
+    <meta
+      property="og:description"
+      content="Angular and TypeScript front-end developer based in Damietta, Egypt."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("theme");
+          var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          if (saved === "dark" || (!saved && prefersDark)) {
+            document.documentElement.classList.add("dark");
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
-
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>

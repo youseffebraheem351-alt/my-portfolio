@@ -1,175 +1,107 @@
-import { motion } from "framer-motion";
-import { ChevronDown, Github, Linkedin, Mail } from "lucide-react";
-import profileImage from "@/assets/WhatsApp Image 2026-04-27 at 3.25.21 AM.jpeg";
+import avatar from "@/assets/profile-avatar.webp";
+import Reveal from "./Reveal";
 
+const specs = [
+  { label: "Now", value: "Open to remote front-end roles" },
+  { label: "Focus", value: "Angular · TypeScript · RxJS" },
+  { label: "Base", value: "Damietta, Egypt" },
+  { label: "Latest", value: "PlayGrid, a games catalogue" },
+];
 
-const Hero = () => {
+export default function Hero() {
   return (
-    <section
-      id="home"
-      className="min-h-screen flex items-center justify-center relative overflow-hidden pt-20"
-    >
-      {/* Cyber Grid Background */}
-      <div className="absolute inset-0 bg-cyber-grid bg-grid opacity-30" />
+    <section id="top" className="relative overflow-hidden pt-28 md:pt-36">
+      <div className="shell">
+        <div className="grid items-end gap-14 md:grid-cols-12 md:gap-10">
+          <div className="md:col-span-7">
+            <div className="animate-rise flex items-center gap-3" style={{ animationDelay: "60ms" }}>
+              <img
+                src={avatar}
+                alt="Youssef Ebraheem Ahmed"
+                width={44}
+                height={44}
+                fetchPriority="high"
+                decoding="async"
+                className="h-11 w-11 rounded-full border border-line object-cover grayscale"
+              />
+              <p className="eyebrow">Front-end developer · Angular &amp; TypeScript</p>
+            </div>
 
-      {/* Gradient Orbs */}
-      <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/20 rounded-full blur-[128px] animate-pulse-glow" />
-      <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-secondary/20 rounded-full blur-[128px] animate-pulse-glow delay-500" />
-
-      <div className="container mx-auto px-6 relative z-10">
-        <div className="flex flex-col lg:flex-row items-center justify-between gap-12">
-          {/* Left Content */}
-          <motion.div
-            className="flex-1 text-center lg:text-left"
-            initial={{ opacity: 0, x: -50 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8 }}
-          >
-            <motion.h1
-              className="text-4xl md:text-6xl lg:text-7xl font-display font-bold mb-6 leading-tight"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.3 }}
-            >
-              Hi, I'm{" "}
-              <span className="text-gradient">
-                Youssef
-              </span>
+            <h1 className="hero-name animate-rise mt-7" style={{ animationDelay: "140ms" }}>
+              Youssef Ebraheem
               <br />
-              <span className="text-gradient">Ebraheem Ahmed</span>
-            </motion.h1>
+              <em className="text-accent">Ahmed</em>
+            </h1>
 
-            <motion.p
-              className="text-base md:text-lg text-muted-foreground mb-2 font-body"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.4 }}
-            >
-              Computers and Information graduate, Information Systems department, and a Route Academy graduate.
-            </motion.p>
+            <div className="animate-rise mt-8 max-w-measure space-y-1.5" style={{ animationDelay: "240ms" }}>
+              <p className="text-[15px] leading-relaxed text-ink-soft sm:text-base">
+                Computers and Information graduate, Information Systems department, and a Route Academy
+                graduate.
+              </p>
+              <p className="text-[15px] leading-relaxed text-ink-soft sm:text-base">
+                One year of hands-on Angular and TypeScript.
+              </p>
+            </div>
 
-            <motion.p
-              className="text-base md:text-lg text-muted-foreground mb-8 max-w-xl mx-auto lg:mx-0 font-body"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.5 }}
-            >
-              One year of hands-on Angular and TypeScript.
-            </motion.p>
-
-            <motion.div
-              className="flex flex-wrap items-center justify-center lg:justify-start gap-4"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.6 }}
-            >
+            <div className="animate-rise mt-9 flex flex-wrap items-center gap-3" style={{ animationDelay: "340ms" }}>
               <a
-                href="#projects"
-                className="bg-gradient-primary px-8 py-4 rounded-full text-primary-foreground font-semibold hover:opacity-90 transition-all hover:scale-105"
+                href="#work"
+                className="group inline-flex items-center gap-3 rounded-full bg-ink px-6 py-3 text-sm text-paper transition-transform duration-300 hover:-translate-y-0.5"
               >
-                View My Work
-              </a>
-              <a
-                href="https://wa.me/201029363208"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="glass px-8 py-4 rounded-full font-semibold hover-glow transition-all"
-              >
-                Contact Me
-              </a>
-            </motion.div>
-
-            {/* Social Links */}
-            <motion.div
-              className="flex items-center justify-center lg:justify-start gap-6 mt-10"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.8 }}
-            >
-              <a
-                href="https://github.com/youseffebraheem351-alt"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-muted-foreground hover:text-primary transition-colors hover:scale-110 transform"
-                aria-label="GitHub profile"
-              >
-                <Github size={28} />
-              </a>
-              <a
-                href="https://www.linkedin.com/in/youssef-ebraheem-4bb30038b"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-muted-foreground hover:text-primary transition-colors hover:scale-110 transform"
-                aria-label="LinkedIn profile"
-              >
-                <Linkedin size={28} />
+                See selected work
+                <svg
+                  width="15"
+                  height="15"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.7"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="transition-transform duration-300 group-hover:translate-y-0.5"
+                  aria-hidden="true"
+                >
+                  <path d="M12 4v15M6 13l6 6 6-6" />
+                </svg>
               </a>
               <a
                 href="mailto:youseffebraheem351@gmail.com"
-                className="text-muted-foreground hover:text-primary transition-colors hover:scale-110 transform"
-                aria-label="Send an email"
+                className="inline-flex items-center gap-2 rounded-full border border-line px-6 py-3 text-sm text-ink transition-colors duration-300 hover:border-ink"
               >
-                <Mail size={28} />
+                Email me
               </a>
-            </motion.div>
-          </motion.div>
-
-          {/* Right - Profile Image */}
-          <motion.div
-            className="flex-1 flex justify-center lg:justify-end"
-            initial={{ opacity: 0, x: 50 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.8, delay: 0.3 }}
-          >
-            <div className="relative">
-              {/* Glowing Border */}
-              <div className="absolute inset-0 bg-gradient-primary rounded-full blur-xl opacity-50 animate-pulse-glow" />
-              
-              {/* Profile Image */}
-              <motion.div
-                className="relative w-72 h-72 md:w-96 md:h-96 rounded-full overflow-hidden border-4 border-primary/30"
-                animate={{ y: [0, -10, 0] }}
-                transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-              >
-                <img
-                  src={profileImage}
-                  alt="Youssef Ebraheem Ahmed"
-                  className="w-full h-full object-cover"
-                  decoding="async"
-                />
-              </motion.div>
-
-              {/* Floating Elements */}
-              <motion.div
-                className="absolute -top-4 -right-4 glass px-4 py-2 rounded-lg"
-                animate={{ y: [0, -5, 0] }}
-                transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
-              >
-                <span className="text-primary font-display font-bold">Angular</span>
-              </motion.div>
-              
-              <motion.div
-                className="absolute -bottom-4 -left-4 glass px-4 py-2 rounded-lg"
-                animate={{ y: [0, 5, 0] }}
-                transition={{ duration: 3, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
-              >
-                <span className="text-secondary font-display font-bold">React</span>
-              </motion.div>
             </div>
-          </motion.div>
-        </div>
 
-        {/* Scroll Indicator */}
-        <motion.div
-          className="absolute bottom-10 left-1/2 transform -translate-x-1/2"
-          animate={{ y: [0, 10, 0] }}
-          transition={{ duration: 2, repeat: Infinity }}
-        >
-          <ChevronDown className="text-primary" size={32} />
-        </motion.div>
+            <p className="animate-rise mt-8 font-mono text-[10.5px] uppercase tracking-[0.16em] text-ink-soft" style={{ animationDelay: "420ms" }}>
+              Damietta, Egypt · UTC+2 · English B1–B2
+            </p>
+          </div>
+
+          <div className="md:col-span-4 md:col-start-9">
+            <Reveal delay={260}>
+              <div className="border border-line bg-surface/70 p-5">
+                <div className="flex items-center justify-between border-b border-line pb-3">
+                  <span className="eyebrow">Right now</span>
+                  <span className="flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-ink-soft">
+                    <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+                    available
+                  </span>
+                </div>
+                <dl className="mt-4 space-y-3.5">
+                  {specs.map((spec) => (
+                    <div key={spec.label} className="flex items-baseline justify-between gap-4">
+                      <dt className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink-soft">
+                        {spec.label}
+                      </dt>
+                      <dd className="text-right text-[13px] leading-snug text-ink">{spec.value}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </div>
+            </Reveal>
+          </div>
+        </div>
       </div>
     </section>
   );
-};
-
-export default Hero;
+}
