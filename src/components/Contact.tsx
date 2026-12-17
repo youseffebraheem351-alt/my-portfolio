@@ -90,7 +90,7 @@ export default function Contact() {
 
               <div className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-4">
                 <p className="mono text-[9.5px] uppercase tracking-[0.18em] text-[var(--faint)]">
-                  Availability
+                  Phone
                 </p>
                 <a
                   href="tel:+201029363208"
