@@ -72,13 +72,13 @@ function Arrow() {
 
 function Card({ project }: { project: Project }) {
   const body = (
-    <div className="grid gap-5 py-9 md:grid-cols-12 md:items-center md:gap-8 md:py-11">
-      <div className="md:col-span-1">
+    <div className="grid gap-5 py-9 md:grid-cols-12 md:items-start md:gap-8 md:py-11">
+      <div className="md:col-span-1 md:pt-2">
         <span className="font-mono text-[11px] tracking-[0.1em] text-ink-soft">{project.index}</span>
       </div>
 
       <div className="md:col-span-5">
-        <h3 className="flex items-baseline gap-2 font-display text-[2rem] leading-none transition-colors duration-300 group-hover:text-accent md:text-[2.6rem]">
+        <h3 className="flex items-baseline gap-2 font-display text-[2rem] leading-none transition-colors duration-300 group-hover:text-accent md:text-[2.9rem]">
           {project.title}
           {project.live ? <Arrow /> : null}
         </h3>

@@ -12,7 +12,7 @@ export default function Hero() {
   return (
     <section id="top" className="relative overflow-hidden pt-28 md:pt-36">
       <div className="shell">
-        <div className="grid items-end gap-14 md:grid-cols-12 md:gap-10">
+        <div className="grid items-start gap-14 md:grid-cols-12 md:gap-10">
           <div className="md:col-span-7">
             <div className="animate-rise flex items-center gap-3" style={{ animationDelay: "60ms" }}>
               <img
@@ -24,7 +24,7 @@ export default function Hero() {
                 decoding="async"
                 className="h-11 w-11 rounded-full border border-line object-cover grayscale"
               />
-              <p className="eyebrow">Front-end developer · Angular &amp; TypeScript</p>
+              <p className="eyebrow">Front-end developer<span className="hidden sm:inline"> · Angular &amp; TypeScript</span></p>
             </div>
 
             <h1 className="hero-name animate-rise mt-7" style={{ animationDelay: "140ms" }}>
@@ -77,7 +77,7 @@ export default function Hero() {
             </p>
           </div>
 
-          <div className="md:col-span-4 md:col-start-9">
+          <div className="md:col-span-4 md:col-start-9 md:pt-1">
             <Reveal delay={260}>
               <div className="border border-line bg-surface/70 p-5">
                 <div className="flex items-center justify-between border-b border-line pb-3">
