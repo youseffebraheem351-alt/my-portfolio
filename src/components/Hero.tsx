@@ -2,8 +2,6 @@ import { useEffect, useRef } from "react";
 import portrait from "@/assets/profile-portrait.webp";
 import Magnetic from "./Magnetic";
 
-const stack = ["Angular", "TypeScript", "RxJS", "Tailwind CSS", "REST APIs", "Git"];
-
 export default function Hero() {
   const ref = useRef<HTMLElement>(null);
 
@@ -33,15 +31,12 @@ export default function Hero() {
   }, []);
 
   return (
-    <section ref={ref} id="top" className="relative overflow-hidden pb-16 pt-32 sm:pb-24 sm:pt-40">
+    <section ref={ref} id="top" className="relative overflow-hidden pb-20 pt-32 sm:pb-28 sm:pt-40">
       <div className="aurora" aria-hidden="true" />
 
       <div className="shell relative">
-        <div className="grid grid-cols-12 gap-5 sm:gap-6 lg:gap-12">
-          <div
-            className="card grad-ring rise col-span-12 flex flex-col justify-between p-7 sm:p-10 lg:col-span-7 lg:p-12"
-            style={{ ["--d" as string]: "0ms" }}
-          >
+        <div className="grid items-center gap-16 sm:gap-20 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-24">
+          <div className="rise" style={{ ["--d" as string]: "0ms" }}>
             <div className="flex items-center gap-2.5">
               <span className="relative flex h-1.5 w-1.5">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[var(--cyan)] opacity-70" />
@@ -54,13 +49,13 @@ export default function Hero() {
               Hi, I'm
             </p>
 
-            <h1 className="display mt-3 text-[clamp(2.7rem,6.6vw,5.6rem)]">
+            <h1 className="display mt-3 text-[clamp(2.7rem,6.2vw,5.4rem)]">
               <span className="grad-text">Youssef</span>
               <br />
               Ebraheem Ahmed
             </h1>
 
-            <div className="mt-8 max-w-[38ch] space-y-3 text-[15px] leading-[1.7] text-[var(--muted)] sm:text-[16.5px]">
+            <div className="mt-8 max-w-[42ch] space-y-3 text-[15px] leading-[1.7] text-[var(--muted)] sm:text-[16.5px]">
               <p>
                 Computers and Information graduate, Information Systems department, and a Route Academy
                 graduate.
@@ -97,7 +92,7 @@ export default function Hero() {
               </Magnetic>
             </div>
 
-            <div className="mt-8 flex items-center gap-2.5">
+            <div className="mt-10 flex items-center gap-2.5">
               <a
                 href="https://github.com/youseffebraheem351-alt"
                 target="_blank"
@@ -134,98 +129,42 @@ export default function Hero() {
           </div>
 
           <div
-            className="rise relative col-span-12 min-h-[420px] overflow-hidden rounded-[24px] p-0 shadow-[0_50px_140px_-50px_rgba(124,92,255,0.65)] lg:col-span-5 lg:mt-8 lg:min-h-0"
-            style={{ ["--d" as string]: "120ms" }}
+            className="rise relative mx-auto w-[300px] sm:w-[380px] lg:mx-0 lg:w-[400px]"
+            style={{ ["--d" as string]: "140ms" }}
           >
-            <img
-              src={portrait}
-              alt="Youssef Ebraheem Ahmed"
-              fetchPriority="high"
-              decoding="async"
-              className="absolute inset-0 h-full w-full scale-[1.09] object-cover object-[50%_20%]"
-              style={{
-                transform:
-                  "translate3d(calc(var(--px, 0) * -12px), calc(var(--py, 0) * -12px), 0) scale(1.09)",
-                transition: "transform 0.5s cubic-bezier(0.16, 1, 0.3, 1)",
-              }}
-            />
             <div
-              className="pointer-events-none absolute inset-0 bg-[radial-gradient(120%_80%_at_15%_0%,rgba(124,92,255,0.22),transparent_58%)] mix-blend-screen"
+              className="pointer-events-none absolute -inset-8 rounded-full bg-[conic-gradient(from_140deg_at_50%_50%,rgba(124,92,255,0.55),rgba(34,211,238,0.45),rgba(124,92,255,0.55))] opacity-60 blur-[46px]"
               aria-hidden="true"
             />
-            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#06070a] via-[#06070a]/25 to-transparent" />
-            <div className="absolute left-4 top-4 flex gap-2">
-              <span className="glass mono rounded-full px-3 py-1.5 text-[9.5px] uppercase tracking-[0.18em] text-[var(--text)]">
+
+            <div className="float-soft relative aspect-square w-full">
+              <div className="relative h-full w-full overflow-hidden rounded-full ring-1 ring-white/12">
+                <img
+                  src={portrait}
+                  alt="Youssef Ebraheem Ahmed"
+                  fetchPriority="high"
+                  decoding="async"
+                  className="h-full w-full scale-[1.02] object-cover object-[50%_16%]"
+                  style={{
+                    transform:
+                      "translate3d(calc(var(--px, 0) * -10px), calc(var(--py, 0) * -10px), 0) scale(1.02)",
+                    transition: "transform 0.6s cubic-bezier(0.16, 1, 0.3, 1)",
+                  }}
+                />
+                <div
+                  className="pointer-events-none absolute inset-0 rounded-full bg-[radial-gradient(120%_90%_at_25%_0%,rgba(124,92,255,0.18),transparent_60%)] mix-blend-screen"
+                  aria-hidden="true"
+                />
+                <div className="pointer-events-none absolute inset-0 rounded-full shadow-[inset_0_0_60px_rgba(6,7,10,0.55)]" />
+              </div>
+
+              <span className="glass mono absolute -right-2 top-4 rounded-full px-3.5 py-2 text-[10px] uppercase tracking-[0.18em] text-[var(--text)] sm:top-6">
                 Angular
               </span>
-              <span className="glass mono rounded-full px-3 py-1.5 text-[9.5px] uppercase tracking-[0.18em] text-[var(--text)]">
+              <span className="glass mono absolute -left-2 bottom-6 rounded-full px-3.5 py-2 text-[10px] uppercase tracking-[0.18em] text-[var(--text)] sm:bottom-10">
                 React
               </span>
             </div>
-            <div className="absolute inset-x-4 bottom-4 flex items-center justify-between gap-2">
-              <span className="glass mono rounded-full px-3 py-1.5 text-[9.5px] uppercase tracking-[0.18em] text-[var(--text)]">
-                Damietta, Egypt
-              </span>
-              <span className="glass mono flex items-center gap-2 rounded-full px-3 py-1.5 text-[9.5px] uppercase tracking-[0.18em] text-[var(--text)]">
-                <span className="pulse-soft h-1.5 w-1.5 rounded-full bg-emerald-400" />
-                Available
-              </span>
-            </div>
-          </div>
-
-          <div
-            className="card rise col-span-6 p-6 sm:p-7 lg:col-span-3"
-            style={{ ["--d" as string]: "240ms" }}
-          >
-            <p className="label">Focus</p>
-            <p className="mt-4 text-[17px] font-medium leading-tight">Front-end</p>
-            <p className="mt-1.5 text-[13px] text-[var(--faint)]">Angular · TypeScript</p>
-          </div>
-
-          <div
-            className="card rise col-span-6 p-6 sm:p-7 lg:col-span-5"
-            style={{ ["--d" as string]: "300ms" }}
-          >
-            <p className="label">Stack</p>
-            <ul className="mt-4 flex flex-wrap gap-1.5">
-              {stack.map((item) => (
-                <li
-                  key={item}
-                  className="rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 text-[11.5px] text-[var(--text)]"
-                >
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div
-            className="card rise col-span-12 flex items-center justify-between gap-4 p-6 sm:p-7 lg:col-span-4"
-            style={{ ["--d" as string]: "360ms" }}
-          >
-            <div>
-              <p className="label">Status</p>
-              <p className="mt-4 text-[13.5px] leading-snug">Open to remote front-end roles</p>
-            </div>
-            <a
-              href="#contact"
-              aria-label="Go to contact"
-              className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-[var(--border)] text-[var(--faint)] transition-colors duration-300 hover:border-[var(--border-strong)] hover:text-[var(--text)]"
-            >
-              <svg
-                width="16"
-                height="16"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.8"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden="true"
-              >
-                <path d="M7 17 17 7M9 7h8v8" />
-              </svg>
-            </a>
           </div>
         </div>
       </div>
