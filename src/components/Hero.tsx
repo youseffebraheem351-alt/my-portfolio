@@ -27,7 +27,7 @@ export default function Hero() {
         <div className="order-2 flex flex-col justify-center px-5 pb-14 pt-10 sm:px-8 lg:order-1 lg:col-span-7 lg:py-24 lg:pl-[max(2rem,calc((100vw-1200px)/2))] lg:pr-14">
           <div className="animate-rise flex items-center gap-3" style={{ animationDelay: "40ms" }}>
             <span className="h-2 w-2 bg-accent" aria-hidden="true" />
-            <p className="eyebrow">Front-end developer · Angular &amp; TypeScript</p>
+            <p className="eyebrow">Front-end developer<span className="hidden sm:inline"> · Angular &amp; TypeScript</span></p>
           </div>
 
           <h1
