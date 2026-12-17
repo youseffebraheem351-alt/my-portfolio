@@ -22,6 +22,8 @@ const Index = () => {
         Skip to content
       </a>
 
+      <div className="pointer-events-none fixed inset-x-0 top-0 z-40 h-24 bg-gradient-to-b from-[var(--bg)] via-[var(--bg)]/75 to-transparent" aria-hidden="true" />
+
       <div className="relative z-10">
         <Nav />
         <main>
