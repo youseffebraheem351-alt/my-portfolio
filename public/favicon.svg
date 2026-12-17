@@ -1,4 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" fill="#C6F53F"/>
-  <text x="32" y="43" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#0A0A0B" text-anchor="middle" letter-spacing="-1">YE</text>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b39bff"/>
+      <stop offset="0.55" stop-color="#7c5cff"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#07080b"/>
+  <rect x="6" y="6" width="52" height="52" rx="13" fill="url(#g)"/>
+  <text x="32" y="42" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#07080b" text-anchor="middle">YE</text>
 </svg>

@@ -1,107 +1,111 @@
 import portrait from "@/assets/profile-portrait.webp";
+import Magnetic from "./Magnetic";
 
-const socials = [
-  { label: "GitHub", href: "https://github.com/youseffebraheem351-alt" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/youssef-ebraheem-4bb30038b" },
-];
+const stack = ["Angular", "TypeScript", "RxJS", "Tailwind CSS", "REST APIs", "Git"];
 
 export default function Hero() {
   return (
-    <section id="top" className="relative border-b border-line pt-16">
-      <div className="grid grid-cols-1 lg:grid-cols-12">
-        <div className="relative order-1 h-[46vh] min-h-[300px] w-full overflow-hidden lg:order-2 lg:col-span-5 lg:h-[calc(100vh-8rem)]">
-          <img
-            src={portrait}
-            alt="Youssef Ebraheem Ahmed"
-            fetchPriority="high"
-            decoding="async"
-            className="h-full w-full object-cover object-[50%_26%] grayscale contrast-[1.05]"
-          />
-          <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-paper via-paper/15 to-transparent lg:bg-gradient-to-r lg:from-paper lg:via-paper/25 lg:to-transparent" />
-          <div className="absolute left-0 top-0 hidden h-full w-[3px] bg-accent lg:block" />
-          <p className="absolute bottom-4 left-5 font-mono text-[10px] uppercase tracking-[0.2em] text-ink/70 lg:bottom-8 lg:left-8">
-            Damietta, Egypt — 2026
-          </p>
-        </div>
+    <section id="top" className="relative pb-4 pt-28 sm:pt-32">
+      <div className="shell">
+        <div className="grid grid-cols-12 gap-3 sm:gap-4">
+          <div className="card grad-ring animate-rise col-span-12 flex flex-col justify-between p-6 sm:p-9 lg:col-span-7">
+            <div className="flex items-center gap-2">
+              <span className="relative flex h-2 w-2">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[var(--cyan)] opacity-70" />
+                <span className="relative inline-flex h-2 w-2 rounded-full bg-[var(--cyan)]" />
+              </span>
+              <p className="mono text-[10.5px] uppercase tracking-[0.22em] text-[var(--muted)]">
+                Front-end developer · Angular &amp; TypeScript
+              </p>
+            </div>
 
-        <div className="order-2 flex flex-col justify-center px-5 pb-14 pt-10 sm:px-8 lg:order-1 lg:col-span-7 lg:py-24 lg:pl-[max(2rem,calc((100vw-1200px)/2))] lg:pr-14">
-          <div className="animate-rise flex items-center gap-3" style={{ animationDelay: "40ms" }}>
-            <span className="h-2 w-2 bg-accent" aria-hidden="true" />
-            <p className="eyebrow">Front-end developer<span className="hidden sm:inline"> · Angular &amp; TypeScript</span></p>
-          </div>
+            <h1 className="mt-8 text-[clamp(2.5rem,5.4vw,4.3rem)] font-bold leading-[0.94] tracking-[-0.045em]">
+              <span className="grad-text">Youssef</span>
+              <br />
+              Ebraheem Ahmed
+            </h1>
 
-          <h1
-            className="display animate-rise mt-7 text-[clamp(2.7rem,5.6vw,4.7rem)] font-medium leading-[0.92]"
-            style={{ animationDelay: "120ms" }}
-          >
-            <span className="outline-text block">Youssef</span>
-            <span className="block">Ebraheem Ahmed</span>
-          </h1>
+            <div className="mt-7 max-w-[36rem] space-y-1.5 text-[15px] leading-relaxed text-[var(--muted)] sm:text-base">
+              <p>
+                Computers and Information graduate, Information Systems department, and a Route Academy
+                graduate.
+              </p>
+              <p>One year of hands-on Angular and TypeScript.</p>
+            </div>
 
-          <div
-            className="animate-rise mt-8 max-w-[34rem] space-y-2 text-[15px] leading-relaxed text-ink-soft sm:text-base"
-            style={{ animationDelay: "220ms" }}
-          >
-            <p>
-              Computers and Information graduate, Information Systems department, and a Route Academy
-              graduate.
-            </p>
-            <p>One year of hands-on Angular and TypeScript.</p>
-          </div>
-
-          <div className="animate-rise mt-9 flex flex-wrap items-center gap-3" style={{ animationDelay: "300ms" }}>
-            <a
-              href="#work"
-              className="group inline-flex items-center gap-3 bg-accent px-6 py-3.5 text-sm font-medium on-accent transition-transform duration-300 hover:-translate-y-0.5"
-            >
-              View the work
-              <svg
-                width="15"
-                height="15"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.8"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                className="transition-transform duration-300 group-hover:translate-y-0.5"
-                aria-hidden="true"
+            <div className="mt-9 flex flex-wrap items-center gap-3">
+              <Magnetic
+                href="#work"
+                className="group inline-flex items-center gap-2.5 rounded-full grad-bg px-6 py-3.5 text-sm font-semibold text-[#07080b] shadow-[0_18px_45px_-18px_rgba(124,92,255,0.9)]"
               >
-                <path d="M12 4v15M6 13l6 6 6-6" />
+                View the work
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="transition-transform duration-300 group-hover:translate-y-0.5" aria-hidden="true">
+                  <path d="M12 4v15M6 13l6 6 6-6" />
+                </svg>
+              </Magnetic>
+              <Magnetic
+                href="mailto:youseffebraheem351@gmail.com"
+                className="inline-flex items-center gap-2 rounded-full border border-[var(--border)] px-6 py-3.5 text-sm font-medium text-[var(--text)] transition-colors duration-300 hover:border-[var(--border-strong)] hover:bg-[var(--surface)]"
+              >
+                Email me
+              </Magnetic>
+            </div>
+          </div>
+
+          <div className="card animate-rise relative col-span-12 min-h-[380px] overflow-hidden p-0 lg:col-span-5 lg:min-h-0" style={{ animationDelay: "120ms" }}>
+            <img
+              src={portrait}
+              alt="Youssef Ebraheem Ahmed"
+              fetchPriority="high"
+              decoding="async"
+              className="absolute inset-0 h-full w-full object-cover object-[50%_22%]"
+            />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#07080b] via-[#07080b]/25 to-transparent" />
+            <div className="absolute inset-x-4 bottom-4 flex items-center justify-between gap-2">
+              <span className="glass mono rounded-full px-3 py-1.5 text-[9.5px] uppercase tracking-[0.18em] text-[var(--text)]">
+                Damietta, Egypt
+              </span>
+              <span className="glass mono flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[9.5px] uppercase tracking-[0.18em] text-[var(--text)]">
+                <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                Available
+              </span>
+            </div>
+          </div>
+
+          <div className="card animate-rise col-span-6 p-5 sm:p-6 lg:col-span-3" style={{ animationDelay: "200ms" }}>
+            <p className="mono text-[10px] uppercase tracking-[0.2em] text-[var(--muted)]">Focus</p>
+            <p className="mt-3 text-lg font-medium leading-tight">Front-end</p>
+            <p className="mt-1 text-sm text-[var(--muted)]">Angular · TypeScript</p>
+          </div>
+
+          <div className="card animate-rise col-span-6 p-5 sm:p-6 lg:col-span-5" style={{ animationDelay: "260ms" }}>
+            <p className="mono text-[10px] uppercase tracking-[0.2em] text-[var(--muted)]">Stack</p>
+            <ul className="mt-3 flex flex-wrap gap-1.5">
+              {stack.map((item) => (
+                <li
+                  key={item}
+                  className="rounded-full border border-[var(--border)] bg-[var(--surface)] px-2.5 py-1 text-[11px] text-[var(--text)]"
+                >
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div className="card animate-rise col-span-12 flex items-center justify-between gap-4 p-5 sm:p-6 lg:col-span-4" style={{ animationDelay: "320ms" }}>
+            <div>
+              <p className="mono text-[10px] uppercase tracking-[0.2em] text-[var(--muted)]">Status</p>
+              <p className="mt-3 text-sm leading-snug">Open to remote front-end roles</p>
+            </div>
+            <a
+              href="#contact"
+              aria-label="Go to contact"
+              className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-[var(--border)] text-[var(--muted)] transition-colors duration-300 hover:border-[var(--border-strong)] hover:text-[var(--text)]"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M9 7h8v8" />
               </svg>
             </a>
-            <a
-              href="mailto:youseffebraheem351@gmail.com"
-              className="inline-flex items-center gap-2 border border-ink/25 px-6 py-3.5 text-sm font-medium transition-colors duration-300 hover:border-ink"
-            >
-              Email me
-            </a>
-          </div>
-
-          <div
-            className="animate-rise mt-11 flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-line pt-5"
-            style={{ animationDelay: "380ms" }}
-          >
-            {socials.map((social) => (
-              <a
-                key={social.label}
-                href={social.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="link-underline font-mono text-[10.5px] uppercase tracking-[0.16em] text-ink-soft transition-colors hover:text-ink"
-              >
-                {social.label} ↗
-              </a>
-            ))}
-            <a
-              href="tel:+201029363208"
-              className="link-underline font-mono text-[10.5px] uppercase tracking-[0.16em] text-ink-soft transition-colors hover:text-ink"
-            >
-              010 2936 3208
-            </a>
-            <span className="ml-auto hidden font-mono text-[10.5px] uppercase tracking-[0.16em] text-ink-soft sm:inline">
-              Open to remote roles
-            </span>
           </div>
         </div>
       </div>

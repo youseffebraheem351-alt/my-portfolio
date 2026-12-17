@@ -5,12 +5,10 @@ function Run({ ariaHidden = false }: { ariaHidden?: boolean }) {
     <div className="flex shrink-0 items-center" aria-hidden={ariaHidden || undefined}>
       {words.map((word) => (
         <span key={word} className="flex items-center">
-          <span className="px-6 font-display text-[11px] font-medium uppercase tracking-[0.18em] on-accent sm:text-xs">
+          <span className="px-6 text-[12px] font-medium uppercase tracking-[0.16em] text-[var(--muted)]">
             {word}
           </span>
-          <span className="on-accent opacity-40" aria-hidden="true">
-            ✦
-          </span>
+          <span className="h-1 w-1 rounded-full grad-bg" aria-hidden="true" />
         </span>
       ))}
     </div>
@@ -19,7 +17,7 @@ function Run({ ariaHidden = false }: { ariaHidden?: boolean }) {
 
 export default function Marquee() {
   return (
-    <div className="border-b border-line bg-accent py-3.5">
+    <div className="my-4 border-y border-[var(--border)] bg-[var(--surface)] py-3.5 sm:my-6">
       <div className="marquee">
         <div className="marquee-track">
           <Run />
