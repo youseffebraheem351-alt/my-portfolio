@@ -20,17 +20,17 @@ export default function Hero() {
               Angular &amp; React
             </h1>
             <p className="mt-6 max-w-[34ch] text-[19px] leading-[1.4] tracking-[-0.02em] text-[var(--muted)] sm:text-[21px]">
-              Information Systems graduate and Route Academy graduate, building interfaces for the web.
+              Information Systems graduate and Route Academy graduate.
             </p>
 
-            <div className="mt-8 flex flex-wrap items-center gap-3">
-              <a href="https://wa.me/201029363208" className="btn btn-primary">
-                <Whatsapp />
+            <div className="mt-8 flex flex-nowrap items-center gap-3">
+              <a href="https://wa.me/201029363208" className="btn btn-primary shrink-0 whitespace-nowrap">
+                <Whatsapp className="shrink-0" />
                 Contact
               </a>
-              <a href="#projects" className="btn btn-outline group">
+              <a href="#projects" className="btn btn-outline group shrink-0 whitespace-nowrap">
                 View my work
-                <ArrowRight className="transition-transform duration-300 group-hover:translate-x-0.5" />
+                <ArrowRight className="shrink-0 transition-transform duration-300 group-hover:translate-x-0.5" />
               </a>
             </div>
           </Reveal>
