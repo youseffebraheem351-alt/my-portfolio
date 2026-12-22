@@ -20,7 +20,7 @@ const groups = [
   {
     title: "Tools",
     icon: <Wrench />,
-    items: ["Git", "GitHub", "REST APIs", "VS Code"],
+    items: ["Git", "GitHub", "REST APIs"],
   },
 ];
 
