@@ -1,5 +1,5 @@
 import portrait from "@/assets/profile-portrait.webp";
-import { ArrowRight, Mail } from "./Icons";
+import { ArrowRight, Whatsapp } from "./Icons";
 import Reveal from "./Reveal";
 
 export default function Hero() {
@@ -17,16 +17,15 @@ export default function Hero() {
             <h1 className="mt-4 text-[clamp(1.95rem,8vw,3.2rem)] font-medium leading-[1.06] tracking-[-0.03em]">
               Front-end developer
               <br />
-              Angular &amp; TypeScript
-            </h1>
+              Angular &amp; React
 
             <p className="mt-6 max-w-[34ch] text-[19px] leading-[1.4] tracking-[-0.02em] text-[var(--muted)] sm:text-[21px]">
               Information Systems graduate and Route Academy graduate, building interfaces for the web.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
-              <a href="#contact" className="btn btn-primary">
-                <Mail />
+              <a href="https://wa.me/201029363208" className="btn btn-primary">
+                <Whatsapp />
                 Contact
               </a>
               <a href="#projects" className="btn btn-outline group">
