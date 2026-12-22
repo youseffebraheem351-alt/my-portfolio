@@ -46,13 +46,13 @@ export default function Contact() {
               </div>
             </div>
 
-            <div className="rounded-[20px] border border-[var(--line)] bg-[var(--card)] p-6 sm:p-8">
+            <div className="rounded-[20px] border border-[var(--line)] bg-[var(--card)] p-5 sm:p-8">
               <div className="flex items-center justify-between gap-4 border-b border-[var(--line)] pb-5">
                 <div className="min-w-0">
                   <p className="text-[12px] tracking-[-0.01em] text-[var(--faint)]">Email</p>
                   <a
                     href={`mailto:${EMAIL}`}
-                    className="mt-1 block truncate text-[15px] font-medium tracking-[-0.01em] transition-opacity duration-300 hover:opacity-70"
+                    className="mt-1 block break-all text-[14px] font-medium tracking-[-0.01em] transition-opacity duration-300 hover:opacity-70 sm:text-[15px]"
                   >
                     {EMAIL}
                   </a>

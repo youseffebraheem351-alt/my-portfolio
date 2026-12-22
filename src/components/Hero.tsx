@@ -14,7 +14,7 @@ export default function Hero() {
               Hey <span aria-hidden="true">👋</span>, I&apos;m Youssef
             </p>
 
-            <h1 className="mt-4 text-[2.5rem] font-medium leading-[1.06] tracking-[-0.03em] sm:text-[3rem] lg:text-[3.2rem]">
+            <h1 className="mt-4 text-[clamp(1.95rem,8vw,3.2rem)] font-medium leading-[1.06] tracking-[-0.03em]">
               Front-end developer
               <br />
               Angular &amp; TypeScript
