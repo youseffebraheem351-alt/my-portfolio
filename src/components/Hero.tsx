@@ -8,13 +8,13 @@ export default function Hero() {
       <div className="wash" aria-hidden="true" />
 
       <div className="shell relative pb-16 pt-28 sm:pb-24 sm:pt-36 lg:pt-44">
-        <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.78fr)] lg:gap-16">
+        <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-12">
           <Reveal>
             <p className="text-[19px] font-medium tracking-[-0.02em] sm:text-[21px]">
               Hey <span aria-hidden="true">👋</span>, I&apos;m Youssef
             </p>
 
-            <h1 className="mt-4 text-[2.6rem] font-medium leading-[1.04] tracking-[-0.03em] sm:text-[3.4rem] lg:text-[3.65rem]">
+            <h1 className="mt-4 text-[2.5rem] font-medium leading-[1.06] tracking-[-0.03em] sm:text-[3rem] lg:text-[3.2rem]">
               Front-end developer
               <br />
               Angular &amp; TypeScript
