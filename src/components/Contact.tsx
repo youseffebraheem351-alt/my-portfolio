@@ -34,14 +34,14 @@ export default function Contact() {
                 role and I&apos;ll get back to you.
               </p>
 
-              <div className="mt-8 flex flex-wrap items-center gap-3">
-                <a href={`mailto:${EMAIL}`} className="btn btn-primary">
-                  <Mail />
+              <div className="mt-8 flex flex-nowrap items-center gap-3">
+                <a href={`mailto:${EMAIL}`} className="btn btn-primary shrink-0 whitespace-nowrap">
+                  <Mail className="shrink-0" />
                   Email me
                 </a>
-                <a href="#projects" className="btn btn-outline group">
+                <a href="#projects" className="btn btn-outline group shrink-0 whitespace-nowrap">
                   See projects
-                  <ArrowRight className="transition-transform duration-300 group-hover:translate-x-0.5" />
+                  <ArrowRight className="shrink-0 transition-transform duration-300 group-hover:translate-x-0.5" />
                 </a>
               </div>
             </div>
