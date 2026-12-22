@@ -2,59 +2,60 @@ import { useEffect, useState } from "react";
 import ThemeToggle from "./ThemeToggle";
 
 const links = [
-  { label: "Home", href: "#top" },
-  { label: "Skills", href: "#skills" },
-  { label: "Projects", href: "#projects" },
-  { label: "Contact", href: "#contact" },
+  { id: "top", label: "Home" },
+  { id: "toolkit", label: "Toolkit" },
+  { id: "projects", label: "Projects" },
+  { id: "contact", label: "Contact" },
 ];
 
 export default function Nav() {
-  const [lifted, setLifted] = useState(false);
+  const [active, setActive] = useState("top");
 
   useEffect(() => {
-    const onScroll = () => setLifted(window.scrollY > 16);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
+    const sections = links
+      .map((link) => document.getElementById(link.id))
+      .filter((node): node is HTMLElement => Boolean(node));
+
+    if (!sections.length || typeof IntersectionObserver === "undefined") return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) setActive(entry.target.id);
+        });
+      },
+      { rootMargin: "-40% 0px -50% 0px", threshold: 0 }
+    );
+
+    sections.forEach((section) => observer.observe(section));
+    return () => observer.disconnect();
   }, []);
 
   return (
-    <header className="fixed inset-x-0 top-3 z-50 sm:top-5">
-      <div className="shell">
-        <div
-          className={`flex items-center justify-between gap-3 rounded-full border px-2.5 py-2 transition-all duration-500 sm:px-3 ${
-            lifted
-              ? "border-[var(--border)] bg-[var(--glass-nav)] shadow-[0_24px_60px_-40px_rgba(0,0,0,0.95)] backdrop-blur-xl"
-              : "border-transparent bg-transparent"
-          }`}
-        >
-          <a
-            href="#top"
-            className="flex items-center gap-2.5 pl-1"
-            aria-label="Youssef Ebraheem Ahmed, back to top"
-          >
-            <span className="grid h-8 w-8 place-items-center rounded-[10px] grad-bg text-[11px] font-bold text-[#07080b]">
-              YE
-            </span>
-            <span className="hidden text-[13.5px] font-medium tracking-[-0.01em] sm:inline">
-              Youssef Ebraheem
-            </span>
-          </a>
-
-          <nav className="flex items-center gap-0.5 sm:gap-1" aria-label="Sections">
-            {links.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                className="rounded-full px-3 py-2 text-[12.5px] font-medium text-[var(--muted)] transition-colors duration-300 hover:bg-[var(--surface)] hover:text-[var(--text)]"
-              >
-                {link.label}
-              </a>
-            ))}
-            <ThemeToggle />
-          </nav>
-        </div>
-      </div>
+    <header className="fixed inset-x-0 top-4 z-50 flex justify-center px-4 sm:top-6">
+      <nav
+        aria-label="Sections"
+        className="flex items-center gap-0.5 rounded-full border border-[var(--line)] bg-[var(--nav-bg)] p-1.5 shadow-[0_12px_34px_-22px_rgba(0,0,0,0.55)] backdrop-blur-xl"
+      >
+        {links.map((link) => {
+          const isActive = active === link.id;
+          return (
+            <a
+              key={link.id}
+              href={`#${link.id}`}
+              aria-current={isActive ? "true" : undefined}
+              className={`rounded-full px-3 py-1.5 text-[13px] font-medium tracking-[-0.01em] transition-colors duration-300 sm:px-4 sm:text-sm ${
+                isActive
+                  ? "bg-[var(--chip)] text-[var(--ink)]"
+                  : "text-[var(--muted)] hover:text-[var(--ink)]"
+              }`}
+            >
+              {link.label}
+            </a>
+          );
+        })}
+        <ThemeToggle />
+      </nav>
     </header>
   );
 }
