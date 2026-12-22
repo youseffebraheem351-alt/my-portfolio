@@ -47,24 +47,24 @@ export default function Contact() {
             </div>
 
             <div className="rounded-[20px] border border-[var(--line)] bg-[var(--card)] p-5 sm:p-8">
-              <div className="flex items-center justify-between gap-4 border-b border-[var(--line)] pb-5">
-                <div className="min-w-0">
+              <div className="border-b border-[var(--line)] pb-5">
+                <div className="flex items-center justify-between gap-4">
                   <p className="text-[12px] tracking-[-0.01em] text-[var(--faint)]">Email</p>
-                  <a
-                    href={`mailto:${EMAIL}`}
-                    className="mt-1 block break-all text-[14px] font-medium tracking-[-0.01em] transition-opacity duration-300 hover:opacity-70 sm:text-[15px]"
+                  <button
+                    type="button"
+                    onClick={copy}
+                    aria-label={copied ? "Email copied" : "Copy email address"}
+                    className="icon-btn shrink-0"
                   >
-                    {EMAIL}
-                  </a>
+                    {copied ? <Check /> : <Copy />}
+                  </button>
                 </div>
-                <button
-                  type="button"
-                  onClick={copy}
-                  aria-label={copied ? "Email copied" : "Copy email address"}
-                  className="icon-btn shrink-0"
+                <a
+                  href={`mailto:${EMAIL}`}
+                  className="mt-1 block text-[14px] font-medium tracking-[-0.01em] transition-opacity duration-300 hover:opacity-70 sm:text-[15px]"
                 >
-                  {copied ? <Check /> : <Copy />}
-                </button>
+                  {EMAIL}
+                </a>
               </div>
 
               <div className="border-b border-[var(--line)] py-5">
