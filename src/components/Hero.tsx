@@ -11,14 +11,14 @@ export default function Hero() {
         <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-12">
           <Reveal>
             <p className="text-[19px] font-medium tracking-[-0.02em] sm:text-[21px]">
-              Hey <span aria-hidden="true">👋</span>, I&apos;m Youssef
+              Hey, I&apos;m Youssef
             </p>
 
             <h1 className="mt-4 text-[clamp(1.95rem,8vw,3.2rem)] font-medium leading-[1.06] tracking-[-0.03em]">
               Front-end developer
               <br />
               Angular &amp; React
-
+            </h1>
             <p className="mt-6 max-w-[34ch] text-[19px] leading-[1.4] tracking-[-0.02em] text-[var(--muted)] sm:text-[21px]">
               Information Systems graduate and Route Academy graduate, building interfaces for the web.
             </p>
