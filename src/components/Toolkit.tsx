@@ -26,7 +26,7 @@ const groups = [
 
 export default function Toolkit() {
   return (
-    <section id="toolkit" className="shell pb-6">
+    <section id="toolkit" className="shell scroll-mt-24 pb-6 sm:scroll-mt-28">
       <Reveal>
         <div className="flex flex-col items-center gap-5 pb-10 pt-16 text-center sm:pb-14 sm:pt-20">
           <h2 className="serif text-[2.5rem] leading-[1.05] sm:text-[3.25rem]">My toolkit</h2>

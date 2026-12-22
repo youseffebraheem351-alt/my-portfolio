@@ -73,7 +73,7 @@ const glyph = {
 
 export default function Projects() {
   return (
-    <section id="projects" className="shell pt-6">
+    <section id="projects" className="shell scroll-mt-24 pt-6 sm:scroll-mt-28">
       <Reveal>
         <div className="flex flex-col items-center gap-5 pb-10 pt-16 text-center sm:pb-14 sm:pt-20">
           <h2 className="serif text-[2.5rem] leading-[1.05] sm:text-[3.25rem]">My projects</h2>

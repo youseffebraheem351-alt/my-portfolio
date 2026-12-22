@@ -4,7 +4,7 @@ import Reveal from "./Reveal";
 
 export default function Hero() {
   return (
-    <section id="top" className="relative overflow-hidden">
+    <section id="top" className="relative scroll-mt-24 overflow-hidden sm:scroll-mt-28">
       <div className="wash" aria-hidden="true" />
 
       <div className="shell relative pb-16 pt-28 sm:pb-24 sm:pt-36 lg:pt-44">

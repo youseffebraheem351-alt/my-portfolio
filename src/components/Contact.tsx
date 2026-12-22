@@ -18,7 +18,7 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="shell my-16 sm:my-24">
+    <section id="contact" className="shell my-16 scroll-mt-24 sm:my-24 sm:scroll-mt-28">
       <Reveal>
         <div className="card relative overflow-hidden p-6 sm:p-10 lg:p-12">
           <div
