@@ -35,7 +35,7 @@ export default function Hero() {
             </div>
           </Reveal>
 
-          <Reveal delay={120} className="mx-auto w-full max-w-[400px] lg:mx-0 lg:max-w-none lg:translate-x-6">
+          <Reveal delay={120} className="mx-auto w-full max-w-[400px] lg:mx-0 lg:max-w-none lg:relative lg:left-6">
             <div className="card p-2">
               <img
                 src={portrait}
